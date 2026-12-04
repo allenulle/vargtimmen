@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vargtimmen — B Constellation</title>
+<meta name="description" content="Vargtimmen is a creative duo in Stockholm working across online, motion, music and social content.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060A10">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vargtimmen">
+<meta property="og:description" content="A creative duo in Stockholm working across online, motion, music and social content.">
+<meta name="twitter:card" content="summary">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#060A10}
+a{color:#F5F5F5;text-decoration:none}
+a:hover{color:#F5F5F5}
+@keyframes boil{0%{filter:url(#vtw1)}34%{filter:url(#vtw2)}67%{filter:url(#vtw3)}100%{filter:url(#vtw1)}}
+.hd:hover,a:hover .hd{animation:boil .42s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.hd:hover,a:hover .hd{animation:none;filter:url(#vtw1)}}
+@keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes twsoft{0%,100%{opacity:.7}50%{opacity:1}}
+@keyframes driftA{0%{transform:translate(-22%,-14%) scale(.95)}100%{transform:translate(26%,18%) scale(1.35)}}
+@keyframes driftB{0%{transform:translate(18%,12%) scale(1.25)}100%{transform:translate(-28%,-16%) scale(.85)}}
+@keyframes driftC{0%{transform:translate(-12%,16%) scale(.85);opacity:.5}100%{transform:translate(16%,-22%) scale(1.3);opacity:1}}
+.blob{position:absolute;pointer-events:none;background-size:100% 100%;background-repeat:no-repeat;will-change:transform,opacity}
+.vig{position:absolute;inset:0;pointer-events:none;z-index:790;background-size:100% 100%}
+.gr{position:absolute;left:-256px;top:-256px;width:calc(100% + 512px);height:calc(100% + 512px);pointer-events:none;z-index:800;opacity:var(--go);background-size:256px 256px;will-change:transform;animation:grs 1s steps(1) infinite}
+@keyframes grs{0%{transform:translate(37px,113px)}8.33%{transform:translate(201px,59px)}16.67%{transform:translate(83px,190px)}25%{transform:translate(151px,22px)}33.33%{transform:translate(12px,160px)}41.67%{transform:translate(230px,97px)}50%{transform:translate(66px,241px)}58.33%{transform:translate(174px,138px)}66.67%{transform:translate(101px,7px)}75%{transform:translate(249px,203px)}83.33%{transform:translate(28px,76px)}91.67%{transform:translate(140px,226px)}100%{transform:translate(37px,113px)}}
+@keyframes wkA{0%,100%{transform:translateX(0)}22%{transform:translateX(-4%)}41%{transform:translateX(-1%)}63%{transform:translateX(-11%)}78%{transform:translateX(-9%)}90%{transform:translateX(-2%)}}
+@keyframes wkB{0%,100%{transform:translateX(0)}18%{transform:translateX(2.5%)}37%{transform:translateX(9%)}52%{transform:translateX(6.5%)}74%{transform:translateX(1%)}86%{transform:translateX(4%)}}
+@keyframes whA{0%,100%{transform:translate(0,0) rotate(0deg)}30%{transform:translate(-1.6%,.6%) rotate(0deg)}58%{transform:translate(-.5%,-.8%) rotate(0deg)}82%{transform:translate(-2.4%,.2%) rotate(0deg)}}
+@keyframes whB{0%,100%{transform:translate(0,0) rotate(0deg)}27%{transform:translate(1.8%,-.6%) rotate(0deg)}55%{transform:translate(.6%,.8%) rotate(0deg)}80%{transform:translate(2.6%,-.2%) rotate(0deg)}}
+@keyframes wkBl{0%,92%,100%{transform:scaleY(1)}94.5%{transform:scaleY(.07)}97%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.wk{animation:none!important}}
+#vt-b-root[data-v="about"] .tws,#vt-b-root[data-v="contact"] .tws,#vt-b-root[data-v="film"] .tws,#vt-b-root[data-v="film"] .blob{animation-play-state:paused!important}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.ph{position:absolute;pointer-events:none;overflow:hidden;isolation:isolate}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;filter:sepia(.16) contrast(1.05) saturate(.9)}
+.ph .ss{position:absolute;left:0;top:0;opacity:0;animation:vtss 12s linear infinite backwards}
+@keyframes vtss{0%{opacity:0}6.67%{opacity:1}33.33%{opacity:1}40%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ph .ss{animation:none}.ph .ss:first-child{opacity:1}}
+@media (max-width:699px){.ph::after{display:none}.ph img{filter:none}}
+.ph::after{content:'';position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;background-size:160px 160px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.33 .33 .33 0 0 .33 .33 .33 0 0 .33 .33 .33 0 0 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){.gr{animation:none;transform:translate(37px,113px)}}
+</style>
+</helmet>
+<div id="vt-b-root" data-v="{{vtView}}" onMouseMove="{{move}}" onMouseLeave="{{leave}}" onMouseDown="{{down}}" onMouseUp="{{up}}" onTouchStart="{{tdown}}" onTouchMove="{{tmove}}" onTouchEnd="{{up}}" onTouchCancel="{{up}}" style="--go: {{grainO}}; touch-action: none; user-select: none; -webkit-user-select: none; position: relative; height: 100vh; height: 100dvh; min-height: 480px; background: #060A10; color: #F5F5F5; font-family: 'Hanken Grotesk', system-ui, sans-serif; overflow: hidden; cursor: {{cursorCss}}">
+
+<svg aria-hidden="true" width="0" height="0" style="position: absolute"><defs>
+<filter id="vtw1" x="-8%" y="-25%" width="116%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="3" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter>
+<filter id="vtw2" x="-8%" y="-25%" width="116%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="9" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter>
+<filter id="vtw3" x="-8%" y="-25%" width="116%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="15" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter>
+</defs></svg>
+
+<!-- slow drifting light, subtle blotches -->
+<div aria-hidden="true" class="blob b0" style="left: -8%; top: -18%; width: 62%; height: 80%; animation: driftA 38s ease-in-out infinite alternate"></div>
+<div aria-hidden="true" class="blob b1" style="right: -12%; top: 20%; width: 58%; height: 78%; animation: driftB 52s ease-in-out infinite alternate"></div>
+<div aria-hidden="true" class="blob b2" style="left: 22%; bottom: -30%; width: 55%; height: 70%; animation: driftC 45s ease-in-out infinite alternate"></div>
+
+<!-- background dust: same star, just smaller -->
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; opacity: {{starO}}; transition: opacity .9s ease">
+<sc-for list="{{dust}}" as="d" hint-placeholder-count="3">
+<span aria-hidden="true" data-sd="{{d.i}}" style="will-change: transform; position: absolute; left: 0; top: 0; width: {{d.s}}px; height: {{d.s}}px; margin: -{{d.h}}px 0 0 -{{d.h}}px; transform: translate({{d.x}}px,{{d.y}}px) scale({{d.k}}); opacity: {{d.o}}; pointer-events: none">
+<span class="tws" style="display: block; width: 100%; height: 100%; border-radius: 50%; background: #fff; box-shadow: {{d.shadow}}; animation: {{d.anim}}"></span>
+</span>
+</sc-for>
+</div>
+
+<header style="position: absolute; left: {{padX}}px; right: {{padX}}px; top: {{padTop}}px; z-index: 795; display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 0.02em">
+<a href="#top" class="hd" onClick="{{home}}" onMouseEnter="{{logoIn}}" onMouseLeave="{{logoOut}}" aria-label="Vargtimmen, back to start" style="display: block; cursor: inherit">
+<span style="position: relative; display: block; width: {{logoW}}px; height: {{logoH}}px">
+<span aria-hidden="true" style="position: absolute; left: 7%; top: 24%; width: 44%; height: 50%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,240,205,.8), rgba(255,240,205,0)); filter: blur(7px); opacity: {{logoGlow}}; transition: opacity .35s"></span>
+<img src="{{logoSrc}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<img src="{{logoLitSrc}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: {{windowLit}}; transition: opacity .3s">
+</span>
+</a>
+<nav style="display: flex; align-items: center; gap: {{navGap}}px">
+<button class="hd" onClick="{{toggle}}" aria-label="{{toggleAria}}" style="appearance: none; background: none; border: 0; padding: 0; min-height: 44px; display: flex; align-items: center; font: inherit; letter-spacing: inherit; color: #F5F5F5; cursor: inherit">
+<span>{{toggleLabel}}</span>
+</button>
+<a href="#about" class="hd" onClick="{{goAbout}}" style="color: {{aboutC}}">About</a>
+<a href="#contact" class="hd" onClick="{{goContact}}" style="color: {{contactC}}">Contact</a>
+</nav>
+</header>
+
+<!-- SKY -->
+<div id="sky" style="position: absolute; left: 0; top: 100px; width: 100%; height: {{stageH}}px; opacity: {{starO}}; transition: opacity .9s ease; pointer-events: none">
+
+<svg aria-hidden="true" width="100%" height="100%" style="will-change: transform; position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; opacity: {{skyO}}; transition: opacity .6s ease">
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="3">
+<line data-sk="{{l.i}}" x1="{{l.x1}}" y1="{{l.y1}}" x2="{{l.x2}}" y2="{{l.y2}}" stroke="#ffffff" stroke-width="0.5" stroke-opacity="{{l.o}}" style="vector-effect: non-scaling-stroke"></line>
+</sc-for>
+</svg>
+
+<sc-for list="{{fillers}}" as="f" hint-placeholder-count="3">
+<span aria-hidden="true" data-sf="{{f.i}}" style="will-change: transform; position: absolute; left: 0; top: 0; width: {{f.s}}px; height: {{f.s}}px; margin: -{{f.h}}px 0 0 -{{f.h}}px; transform: translate({{f.x}}px,{{f.y}}px) scale({{f.k}}); opacity: {{f.o}}; z-index: {{f.z}}; pointer-events: none">
+<span class="tws" style="display: block; width: 100%; height: 100%; border-radius: 50%; background: #fff; box-shadow: {{f.shadow}}; animation: tw {{f.dur}}s ease-in-out {{f.delay}}s infinite"></span>
+</span>
+</sc-for>
+
+<sc-for list="{{nodes}}" as="n" hint-placeholder-count="6">
+<a href="#film" data-sn="{{n.i}}" tabindex="{{n.ti}}" onClick="{{n.open}}" onMouseEnter="{{n.enter}}" onMouseLeave="{{n.leave}}" aria-label="{{n.title}}, {{n.client}}" style="will-change: transform; pointer-events: {{n.pe}}; position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; transform: translate({{n.x}}px,{{n.y}}px); z-index: {{n.z}}; display: block; cursor: inherit">
+<span data-sc="{{n.i}}" style="will-change: transform; position: absolute; left: 50%; top: 50%; width: {{n.s}}px; height: {{n.s}}px; margin: -{{n.h}}px 0 0 -{{n.h}}px; transform: scale({{n.k}}); opacity: {{n.o}}">
+<span class="tws" style="display: block; width: 100%; height: 100%; border-radius: 50%; background: #fff; box-shadow: {{n.shadow}}; animation: {{n.anim}} {{n.dur}}s ease-in-out {{n.delay}}s infinite"></span>
+</span>
+<span class="hd" data-sl="{{n.i}}" style="pointer-events: {{n.lpe}}; position: absolute; left: {{n.offs}}px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 1px; white-space: nowrap; opacity: {{n.labelO}}; transition: opacity .5s ease">
+<span style="font-size: 14px; line-height: 20px; color: #F5F5F5">{{n.title}}</span>
+<span style="font-size: 12px; line-height: 16px; letter-spacing: 0.02em; color: #8791A1; white-space: {{n.ws}}; max-width: {{n.lmax}}">{{n.client}}<span style="opacity: .6">{{n.at}}</span></span>
+</span>
+</a>
+</sc-for>
+</div>
+
+<!-- LIST -->
+<main id="list" style="position: absolute; inset: 0; display: flex; padding-top: {{listPT}}px; padding-bottom: {{listPB}}; box-sizing: border-box; overflow-y: {{aboutOv}}; touch-action: {{aboutTA}}; pointer-events: {{listPE}}">
+<div style="margin: auto; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: {{rowGap}}px">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
+<div style="opacity: {{r.fo}}; transform: translateY({{r.fy}}px); transition: {{r.tr}}">
+<a href="#film" class="hd" tabindex="{{r.ti}}" onClick="{{r.open}}" onMouseEnter="{{r.enter}}" onMouseLeave="{{r.leave}}" style="display: block; padding: 7px 0; opacity: {{r.opacity}}; transition: opacity .25s; cursor: inherit">
+<span style="display: block; font-size: 14px; line-height: 20px; color: {{r.nameColor}}">{{r.title}}</span>
+<span style="display: block; font-size: 12px; line-height: 16px; letter-spacing: 0.02em; color: #8791A1">{{r.client}}<span style="opacity: .6">{{r.at}}</span></span>
+</a>
+</div>
+</sc-for>
+</div>
+</main>
+
+<!-- ABOUT / CONTACT: the wolves peek in from the sides, the window sits between them -->
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; z-index: {{wolfZ}}; overflow: hidden; clip-path: {{wolfClip}}">
+<sc-for list="{{wolves}}" as="w" hint-placeholder-count="2">
+<div style="position: absolute; top: {{w.top}}; {{w.side}}: 0; width: {{w.w}}%; z-index: {{w.z}}; opacity: {{w.o}}; transform: {{w.tx}}; transform-origin: {{w.org}}; transition: {{w.tr}}">
+<div style="transform: {{w.sel}}; filter: brightness(1.045); transition: transform 1.1s cubic-bezier(0.08,0.9,0.2,1)">
+<div class="wk" style="position: relative; animation: {{w.aPeek}}">
+<img src="{{w.body}}" alt="" style="display: block; width: 100%; height: auto; opacity: {{w.bo}}">
+<div style="position: absolute; inset: 0; display: {{w.hv}}; transform: translate({{w.hx}}%, {{w.hy}}%); transition: transform .5s ease-out">
+<div class="wk" style="position: absolute; inset: 0; display: {{w.hv}}; transform-origin: {{w.headOrigin}}; animation: {{w.aHead}}">
+<img src="{{w.head}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<div style="position: absolute; inset: 0; transform: translate({{w.px}}%, {{w.py}}%); transition: transform .35s ease-out">
+<div style="position: absolute; inset: 0; transform: translate({{w.ex}}%, {{w.ey}}%); transition: transform .22s ease-out"><img class="wk" src="{{w.pup}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: {{w.eyeOrigin}}; animation: {{w.aBlink}}"></div><img class="wk" src="{{w.eyes}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: {{w.eyeOrigin}}; animation: {{w.aBlink}}">
+</div>
+</div>
+</div>
+<div onClick="{{w.pick}}" style="position: absolute; left: {{w.hitL}}%; top: {{w.hitT}}%; width: {{w.hitW}}%; height: {{w.hitH}}%; pointer-events: {{w.pe}}; cursor: inherit"></div>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+
+<!-- ABOUT text: one person at a time, chosen by name or by clicking a wolf -->
+<div id="vt-about" style="position: absolute; left: {{aboutLeft}}px; top: {{aboutTopS}}; bottom: {{aboutBotS}}; width: {{aboutW}}px; overflow-y: {{aboutOv}}; touch-action: {{aboutTA}}; padding-bottom: {{aboutPB}}; box-sizing: border-box; -webkit-mask-image: {{aboutMask}}; mask-image: {{aboutMask}}; z-index: 30; font-size: 13px; line-height: 20px; opacity: {{aboutO}}; transform: translateY({{aboutDy}}px); transition: {{aboutTr}}, left .8s cubic-bezier(0.22,1,0.36,1); pointer-events: {{aboutPE}}">
+<div style="display: flex; gap: 30px; margin-top: {{aboutBand}}px; margin-bottom: 34px; font-size: 17px; line-height: 22px">
+<a href="#claudio" class="hd" tabindex="{{aboutTi}}" onClick="{{pickClaudio}}" style="position: relative; display: inline-block; color: {{claudioC}}; transition: color .3s; cursor: inherit">Claudio</a>
+<a href="#alva" class="hd" tabindex="{{aboutTi}}" onClick="{{pickAlva}}" style="position: relative; display: inline-block; color: {{alvaC}}; transition: color .3s; cursor: inherit">Alva</a>
+</div>
+<div style="display: grid">
+<div style="grid-area: 1 / 1; opacity: {{alvaO}}; transition: opacity .5s ease; pointer-events: {{alvaPE}}">
+<div style="display: {{phInD}}">
+<div style="width: 72%; margin: 18px 0 30px">
+<div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{alvaSc}}; opacity: {{alvaO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
+<img class="ss" src="assets/alva-1.jpg" alt="" decoding="async" style="animation-delay: 0s; object-position: 27% 50%">
+<img class="ss" src="assets/alva-2.jpg" alt="" decoding="async" style="animation-delay: 4s">
+<img class="ss" src="assets/alva-3.webp" alt="" decoding="async" style="animation-delay: 8s; object-position: 18% 50%">
+</div>
+</div>
+</div>
+<div style="color: #8791A1; font-size: 12px; letter-spacing: .03em">Music Producer / Creative / Social Media</div>
+<p style="margin: 14px 0 0; color: #AEB6C2">Alva is an artist based in Stockholm, releasing music as Alya Ave. In 2026 she started Vargtimmen together with Claudio.</p>
+<p style="margin: 12px 0 0; color: #AEB6C2">She composed the music for the films <i>Aletheia</i> (2026, directed by Ali Nori), <i>Allt mitt är ditt, och ditt är mitt</i> (2026, directed by Mara Hendre) and <i>Där smaken växer</i> (2025, directed by Emelie Gotting).</p>
+<p style="margin: 12px 0 0; color: #AEB6C2">Alongside her work in music and at Vargtimmen, she has worked with digital communication and content creation at Friluftsfrämjandet, where she helped build the organisation's TikTok presence from the ground up. Her work spans creative concepts, social media strategy, filming and on-camera production.</p>
+<p style="margin: 12px 0 0; color: #AEB6C2">She graduated in 2026 with a bachelor's degree in Communication, Society and Media Production from Linköping University.</p>
+</div>
+<div style="grid-area: 1 / 1; opacity: {{claudioO}}; transition: opacity .5s ease; pointer-events: {{claudioPE}}">
+<div style="display: {{phInD}}">
+<div style="width: 72%; margin: 18px 0 30px">
+<div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{claudioSc}}; opacity: {{claudioO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
+<img class="ss" src="assets/claudio-1.webp" alt="" decoding="async" style="animation-delay: 0s">
+<img class="ss" src="assets/claudio-2.webp" alt="" decoding="async" style="animation-delay: 4s">
+<img class="ss" src="assets/claudio-3.webp" alt="" decoding="async" style="animation-delay: 8s">
+</div>
+</div>
+</div>
+<div style="color: #8791A1; font-size: 12px; letter-spacing: .03em">Online Artist / Art Director / Motion Designer</div>
+<p style="margin: 14px 0 0; color: #AEB6C2">Claudio is an online artist and art director based in Stockholm. In 2026 he started Vargtimmen together with Alva, a creative duo working across online, motion, music and social content. He has worked there full time since September.</p>
+<p style="margin: 12px 0 0; color: #AEB6C2">He works with high-end finishing and VFX. He has six years in the industry: four at a production company, one at an agency and one in-house, so he knows the work from every side.</p>
+<p style="margin: 12px 0 0; color: #AEB6C2">He graduated in 2020 with a bachelor's degree in Communication, Society and Media Production from Linköping University.</p>
+<p style="margin: 12px 0 0; color: #AEB6C2">He has worked as online artist on Guldägg-winning work, won Noomaraton in 2021 and was on the jury for Guldsvanen 2026.</p>
+</div>
+</div>
+</div>
+
+<!-- ABOUT photos: beside the text on desktop, wide screens only -->
+<div style="position: absolute; left: {{phAL}}px; top: {{phTop}}px; width: {{phW}}px; display: {{phSideD}}; z-index: 30; pointer-events: none">
+<div>
+<div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{alvaSc}}; opacity: {{alvaO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
+<img class="ss" src="assets/alva-1.jpg" alt="" decoding="async" style="animation-delay: 0s; object-position: 27% 50%">
+<img class="ss" src="assets/alva-2.jpg" alt="" decoding="async" style="animation-delay: 4s">
+<img class="ss" src="assets/alva-3.webp" alt="" decoding="async" style="animation-delay: 8s; object-position: 18% 50%">
+</div>
+</div>
+</div>
+<div style="position: absolute; left: {{phCL}}px; top: {{phTop}}px; width: {{phW}}px; display: {{phSideD}}; z-index: 30; pointer-events: none">
+<div>
+<div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{claudioSc}}; opacity: {{claudioO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
+<img class="ss" src="assets/claudio-1.webp" alt="" decoding="async" style="animation-delay: 0s">
+<img class="ss" src="assets/claudio-2.webp" alt="" decoding="async" style="animation-delay: 4s">
+<img class="ss" src="assets/claudio-3.webp" alt="" decoding="async" style="animation-delay: 8s">
+</div>
+</div>
+</div>
+
+<!-- CONTACT: plain text, no symbols -->
+<div style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 30; display: flex; flex-direction: {{cFlow}}; gap: {{cGap}}px; align-items: flex-start; white-space: nowrap; font-size: 13px; line-height: 22px; opacity: {{contactO}}; transition: {{contactTr}}; pointer-events: {{contactPE}}">
+<div><a href="mailto:hej@vargtimmen.nu" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">hej@vargtimmen.nu</a></div>
+<div style="display: flex; flex-direction: column">
+<span style="color: #8791A1">Claudio</span>
+<a href="https://www.instagram.com/madebydiez/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">Instagram</a>
+<a href="https://www.imdb.com/name/nm10989800/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">IMDB</a>
+<a href="https://www.linkedin.com/in/claudio-diez-733010188/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">LinkedIn</a>
+</div>
+<div style="display: flex; flex-direction: column">
+<span style="color: #8791A1">Alva</span>
+<a href="https://www.instagram.com/alva.widing/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">Instagram</a>
+<a href="https://open.spotify.com/artist/7o7wkEPuQbsK26NuMRKIqt?si=Mxtfpb6iQFqBNtbknj-uOw" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">Spotify</a>
+<a href="https://www.linkedin.com/in/alva-widing-b7b3591b1/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">LinkedIn</a>
+</div>
+</div>
+
+<!-- FILM: near-fullscreen YouTube player, background dimmed -->
+<div style="position: absolute; inset: 0; z-index: 796; background: rgba(3,6,10,.9); opacity: {{filmO}}; pointer-events: {{filmPE}}; transition: opacity .5s ease; overflow-y: auto; display: flex; flex-direction: column; align-items: center; padding: 96px 0 56px; box-sizing: border-box" onClick="{{closeFilm}}">
+<div style="margin: auto 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
+<div style="display: flex; flex-direction: column; align-items: center">
+<sc-for list="{{films}}" as="f" hint-placeholder-count="0">
+<iframe src="{{f.src}}" title="Film" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen onClick="{{stop}}" style="display: block; width: {{f.w}}px; height: {{f.h}}px; border: 0; background: #000"></iframe>
+</sc-for>
+<div style="width: {{filmW}}px" onClick="{{stop}}">
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; font-size: 12px; line-height: 16px">
+<span><span style="color: #F5F5F5">{{filmTitle}}</span><span style="color: #8791A1">&nbsp; {{filmSub}}</span></span>
+<span style="display: flex; gap: 18px"><a href="{{filmYt}}" target="_blank" rel="noopener" class="hd" style="color: #8791A1; cursor: inherit">YouTube</a><a href="#close" class="hd" onClick="{{closeFilm}}" style="color: #F5F5F5; cursor: inherit">Close</a></span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 36px; padding-top: 12px; font-size: 12px; line-height: 17px">
+<sc-for list="{{filmCells}}" as="c" hint-placeholder-count="0">
+<div style="display: flex; flex-direction: column"><span style="color: #F5F5F5">{{c.l}}</span><span style="color: #8791A1">{{c.v}}</span></div>
+</sc-for>
+</div>
+</div>
+</div>
+<sc-for list="{{moreFilms}}" as="m" hint-placeholder-count="0">
+<iframe src="{{m.src}}" title="Film" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen onClick="{{stop}}" style="display: block; width: {{m.w}}px; height: {{m.h}}px; border: 0; background: #000"></iframe>
+</sc-for>
+</div>
+</div>
+
+<!-- hover preview -->
+<div id="vt-prev" aria-hidden="true" style="position: absolute; left: 0; top: 0; transform: translate({{previewX}}px,{{previewY}}px); will-change: transform; width: 240px; opacity: {{previewOpacity}}; transition: opacity .2s; pointer-events: none; z-index: 797">
+<div style="position: relative; height: 135px; background: linear-gradient(135deg, #131B27 0%, #1b2636 60%, #131B27 100%)">
+<sc-for list="{{previews}}" as="p" hint-placeholder-count="0">
+<video data-pv="{{p.i}}" src="{{p.src}}" muted loop playsinline preload="auto" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{p.o}}"></video>
+</sc-for>
+</div>
+</div>
+
+<div id="vt-cur" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 25.5px; pointer-events: none; z-index: 799; opacity: {{wolfOpacity}}; will-change: transform; transform: translate({{wolfX}}px,{{wolfY}}px)">
+<img src="assets/cursor-wolf.svg" alt="" style="display: block; width: 100%; height: auto; filter: brightness(1.045); transform-origin: 4% 92%; transform: rotate({{wolfTilt}}deg) scale({{wolfScale}}); transition: transform .15s">
+</div>
+
+<!-- 16mm: soft vignette + grain -->
+<div aria-hidden="true" class="vig"></div>
+<div aria-hidden="true" class="gr"></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"wolfCursor":{"editor":"boolean","default":true},"spinSpeed":{"editor":"range","default":0.022,"min":0,"max":0.15,"step":0.002,"unit":"rad/s"},"grain":{"editor":"range","default":1,"min":0,"max":1.6,"step":0.05}}'>
+// background stars: 30% of the old size, and the ones nearest the viewer (largest perspective scale) are cut further, down to 12%
+const bgk = (sc) => 0.3 * (1 - 0.6 * Math.min(1, Math.max(0, (sc - 1) / 0.86)));
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { mx: -100, my: -100, hot: null, inside: false, view: 'sky', angle: 0, pitch: 0, dragging: false, logoHover: false, w: 1440, h: 900, who: 'claudio', ws: null, film: null, fi: 0 };
+    this.yaw = 0; this.pitchOff = 0; this.vy = 0; this.vp = 0;
+    this.f = 1; this.last = 0; this.dir = 1;
+    this.drag = false; this.lx = 0; this.ly = 0; this.lt = 0;
+    this.introOn = true; this.introT = 0;
+    this.shown = { a: 0, p: 0 };
+    this.makeTiles();
+  }
+  makeTiles() {
+    // 16mm-style grain: one 256 px tile, jumped to 12 positions at 24 fps by a compositor-only transform (no stacked layers).
+    // Each pixel is white or black with a small alpha, so it reads on dark pictures.
+    const out = [];
+    try {
+      const dpr = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
+      const S = Math.round(256 * dpr), N = 1, K = 0.03;
+      let seed = 1234567;
+      const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+      const gauss = () => Math.sqrt(-2 * Math.log(rnd() + 1e-9)) * Math.cos(2 * Math.PI * rnd());
+      const blur = (src) => {
+        const dst = new Float32Array(S * S);
+        for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+          let t = 0;
+          for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) t += src[((y + dy + S) % S) * S + ((x + dx + S) % S)];
+          dst[y * S + x] = t / 9;
+        }
+        return dst;
+      };
+      for (let t = 0; t < N; t++) {
+        const fine = new Float32Array(S * S), coarse = new Float32Array(S * S);
+        for (let i = 0; i < S * S; i++) { fine[i] = gauss(); coarse[i] = gauss(); }
+        const c2 = coarse;
+        const g = new Float32Array(S * S);
+        let sum = 0, sq = 0;
+        for (let i = 0; i < S * S; i++) { g[i] = 1.0 * fine[i]; sum += g[i]; sq += g[i] * g[i]; }
+        const mean = sum / (S * S), sd = Math.sqrt(sq / (S * S) - mean * mean) || 1;
+        const cv = document.createElement('canvas');
+        cv.width = S; cv.height = S;
+        const cx = cv.getContext('2d');
+        const img = cx.createImageData(S, S);
+        for (let i = 0; i < S * S; i++) {
+          const v = (g[i] - mean) / sd;
+          const a = Math.min(Math.abs(v) * K, 0.12);
+          const c = v > 0 ? 255 : 0;
+          img.data[i * 4] = c; img.data[i * 4 + 1] = c; img.data[i * 4 + 2] = c;
+          img.data[i * 4 + 3] = Math.round(a * 255);
+        }
+        cx.putImageData(img, 0, 0);
+        out.push('.gr{background-image:url(' + cv.toDataURL('image/png') + ')}');
+      }
+      // Gradients as textures with dithered alpha: banding is broken at the source,
+      // so nothing crawls when the light drifts.
+      const tex = (w, h, rgb, fn) => {
+        const c = document.createElement('canvas');
+        c.width = w; c.height = h;
+        const x = c.getContext('2d');
+        const im = x.createImageData(w, h);
+        for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+          const a = fn((i + 0.5) / w * 2 - 1, (j + 0.5) / h * 2 - 1) * 255 + (rnd() + rnd() - 1) * 1.3;
+          const k = (j * w + i) * 4;
+          im.data[k] = rgb[0]; im.data[k + 1] = rgb[1]; im.data[k + 2] = rgb[2];
+          im.data[k + 3] = Math.max(0, Math.min(255, Math.round(a)));
+        }
+        x.putImageData(im, 0, 0);
+        return c.toDataURL('image/png');
+      };
+      const gauss2 = (a) => (nx, ny) => {
+        const d2 = Math.min(1, nx * nx + ny * ny);
+        return a * Math.max(0, Math.exp(-3.2 * d2) - Math.exp(-3.2)) / (1 - Math.exp(-3.2));
+      };
+      out.push('.b0{background-image:url(' + tex(256, 256, [84, 128, 196], gauss2(0.136)) + ')}');
+      out.push('.b1{background-image:url(' + tex(256, 256, [104, 132, 196], gauss2(0.112)) + ')}');
+      out.push('.b2{background-image:url(' + tex(256, 256, [70, 116, 172], gauss2(0.112)) + ')}');
+      out.push('.vig{background-image:url(' + tex(256, 160, [0, 0, 0], (nx, ny) => {
+        const r = Math.sqrt(nx * nx + ny * ny) / Math.SQRT2;
+        const u = Math.max(0, Math.min(1, (r - 0.55) / 0.45));
+        return 0.34 * u * u * (3 - 2 * u);
+      }) + ')}');
+      const st = document.createElement('style');
+      st.id = 'vt-grain-css';
+      st.textContent = out.join('\n');
+      const old = document.getElementById('vt-grain-css');
+      if (old) old.remove();
+      document.head.appendChild(st);
+    } catch (e) {}
+    return out;
+  }
+  loadLogos() {
+    // Make every light, neutral colour in the logo pure white (same as the wolves), and drop any transparency on those parts.
+    const white = (t) => {
+      const lightNeutral = (h) => { if (h.length === 3) h = h.split('').map(c => c + c).join(''); const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.45 && Math.max(r, g, b) - Math.min(r, g, b) < 28; };
+      t = t.replace(/#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b/g, (m, h) => lightNeutral(h) ? '#FFFFFF' : m);
+      t = t.replace(/stroke-width="([0-9.]+)"/g, (m, v) => 'stroke-width="' + (parseFloat(v) * 0.45).toFixed(3) + '"').replace(/stroke-width\s*:\s*([0-9.]+)/g, (m, v) => 'stroke-width:' + (parseFloat(v) * 0.45).toFixed(3));
+      return t.replace(/<[a-zA-Z][^>]*>/g, (tag) => /#FFFFFF/i.test(tag) ? tag.replace(/\s(opacity|fill-opacity|stroke-opacity)="[^"]*"/g, '').replace(/(^|;|")\s*(opacity|fill-opacity|stroke-opacity)\s*:\s*[^;"]*;?/g, '$1') : tag);
+    };
+    const get = (id, key) => fetch(id).then(r => r.text()).then(t => {
+      if (t.indexOf('<svg') < 0) return;
+      this.setState({ [key]: 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(white(t)) });
+    }).catch(() => {});
+    try { get('assets/window-off.svg', 'logo'); get('assets/window-lit.svg', 'logoLit'); } catch (e) {}
+  }
+  loadWolves() {
+    // Pull each wolf apart (body / head / eyes) from its own drawing so the head can move and the eyes can blink.
+    const ids = { alva: 'assets/wolf-alva.svg', claudio: 'assets/wolf-claudio.svg' };
+    const LDS = { alva: {"x": 204, "y": 163, "w": 1164, "h": 272, "d": ["M205 243 L205 256 L218 298 L235 330 L256 361 L268 383 L288 406 L326 428 L339 433 L360 434 L373 431 L443 386 L473 372 L491 367 L511 367 L568 380 L646 404 L666 413 L678 415 L695 413 L715 403 L726 391 L734 372 L735 354 L731 339 L724 327 L708 313 L686 303 L654 292 L567 268 L514 258 L489 258 L473 260 L431 272 L396 288 L368 305 L358 305 L308 298 L294 293 L272 276 L244 248 L238 239 L228 232 L216 232 L212 234Z", "M1366 172 L1359 164 L1349 163 L1345 165 L1325 187 L1284 221 L1255 248 L1236 257 L1224 256 L1205 248 L1153 232 L1051 214 L1017 214 L939 223 L918 229 L907 234 L888 247 L875 260 L859 283 L849 305 L842 328 L842 345 L845 355 L851 366 L867 380 L887 386 L901 385 L918 378 L930 367 L937 355 L945 332 L952 322 L956 320 L994 315 L1041 312 L1113 324 L1144 332 L1170 345 L1180 355 L1194 377 L1203 386 L1216 395 L1238 402 L1248 402 L1263 398 L1273 392 L1283 382 L1288 372 L1302 357 L1318 332 L1331 299 L1361 205 L1367 182Z"], "b": [[204, 231, 532, 204], [842, 163, 526, 240]]}, claudio: {"x": 95, "y": 198, "w": 1141, "h": 152, "d": ["M487 263 L483 251 L472 238 L447 219 L424 208 L409 203 L377 199 L304 199 L265 204 L232 212 L175 233 L125 254 L112 261 L103 270 L96 285 L95 296 L98 309 L105 321 L116 330 L131 335 L150 333 L192 314 L259 289 L287 283 L315 280 L365 280 L387 282 L403 288 L423 304 L432 309 L440 311 L453 311 L467 306 L481 293 L487 278Z", "M1235 302 L1228 282 L1216 270 L1167 238 L1140 224 L1104 214 L1074 211 L1050 211 L1012 214 L983 219 L933 234 L895 249 L868 263 L844 283 L837 297 L836 315 L842 330 L852 341 L867 348 L881 349 L897 344 L910 333 L934 321 L987 302 L1031 294 L1079 293 L1098 296 L1121 306 L1180 344 L1199 346 L1214 341 L1225 332 L1232 321Z"], "b": [[95, 198, 393, 138], [836, 211, 400, 139]]} };
+    const split = (txt, wk) => {
+      const doc = new DOMParser().parseFromString(txt, 'image/svg+xml');
+      const root = doc.documentElement;
+      if (!root || root.nodeName !== 'svg' || doc.getElementsByTagName('parsererror').length) return null;
+      const kids = Array.from(root.children);
+      const gi = kids.findIndex(n => n.nodeName === 'g'), di = kids.findIndex(n => n.nodeName === 'defs');
+      if (gi < 1 || di < 0) return null;
+      const uri = (nodes) => {
+        const c = root.cloneNode(false);
+        nodes.forEach(n => c.appendChild(n.cloneNode(true)));
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(c));
+      };
+      const eyeNodes = kids.slice(gi + 1).filter(n => n !== kids[di]);
+      // The drawing only has the brows; add a pupil under each one, sized from the brow it sits under.
+      let pup = null, lidsUri = null, bwF = null;
+      try {
+        const vbA = (root.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+        const vx = vbA.length === 4 ? vbA[0] : 0, vy = vbA.length === 4 ? vbA[1] : 0;
+        const vw = vbA.length === 4 ? vbA[2] : parseFloat(root.getAttribute('width')) || 100, vh = vbA.length === 4 ? vbA[3] : parseFloat(root.getAttribute('height')) || 100;
+        const host = document.createElement('div');
+        host.style.cssText = 'position:absolute;left:-99999px;top:0;visibility:hidden;pointer-events:none';
+        const probe = root.cloneNode(false);
+        probe.setAttribute('width', 1000); probe.setAttribute('height', 1000 * vh / vw);
+        probe.removeAttribute('style');
+        eyeNodes.forEach(n => probe.appendChild(n.cloneNode(true)));
+        host.appendChild(probe); document.body.appendChild(host);
+        const pr = probe.getBoundingClientRect(), k = vw / pr.width;
+        const boxes = Array.from(probe.querySelectorAll('path,ellipse,circle,rect,polygon,polyline,line')).map(n => {
+          const r = n.getBoundingClientRect();
+          return r.width > 0 || r.height > 0 ? { x: vx + (r.left - pr.left) * k, y: vy + (r.top - pr.top) * k, w: r.width * k, h: r.height * k } : null;
+        }).filter(Boolean);
+        document.body.removeChild(host);
+        if (boxes.length >= 2) {
+          const x0 = Math.min(...boxes.map(b => b.x)), x1 = Math.max(...boxes.map(b => b.x + b.w)), mid = (x0 + x1) / 2;
+          const merge = (arr) => { const l = Math.min(...arr.map(b => b.x)), t = Math.min(...arr.map(b => b.y)), r = Math.max(...arr.map(b => b.x + b.w)), bt = Math.max(...arr.map(b => b.y + b.h)); return { x: l, y: t, width: r - l, height: bt - t }; };
+          const L = boxes.filter(b => b.x + b.w / 2 < mid), R = boxes.filter(b => b.x + b.w / 2 >= mid);
+          if (L.length && R.length) {
+            // Alva: Figma lids (traced), fitted over the old brows; static. Pupils sit behind them and do the moving.
+            const LD = LDS[wk] || LDS.alva;
+            const old = merge(boxes), sF = old.width / LD.w * 1.0;
+            const tx = old.x + old.width / 2 - sF * (LD.x + LD.w / 2), ty = old.y + old.height / 2 - sF * (LD.y + LD.h / 2);
+            const lc = root.cloneNode(false), pc = root.cloneNode(false);
+            bwF = Math.max(LD.b[0][2], LD.b[1][2]) * sF / vw;
+            LD.d.forEach((dd, i) => {
+              const pth = doc.createElementNS('http://www.w3.org/2000/svg', 'path');
+              pth.setAttribute('d', dd); pth.setAttribute('fill', '#0A0F17'); pth.setAttribute('stroke', '#0A0F17'); pth.setAttribute('stroke-width', 3); pth.setAttribute('stroke-linejoin', 'round');
+              pth.setAttribute('transform', 'translate(' + tx + ' ' + ty + ') scale(' + sF + ')');
+              lc.appendChild(pth);
+              const bx = LD.b[i], w = bx[2] * sF, cx = tx + sF * (bx[0] + bx[2] / 2) + (wk === 'alva' && i === 1 ? -w * 0.05 : 0), cy = wk === 'alva' ? ty + sF * (bx[1] + bx[3] * 0.66) : ty + sF * (bx[1] + bx[3] / 2) + w * 0.2;
+              const e = doc.createElementNS('http://www.w3.org/2000/svg', 'ellipse');
+              e.setAttribute('cx', cx); e.setAttribute('cy', cy); const pz = wk === 'alva' ? 0.855 : 1.32; e.setAttribute('rx', w * 0.172 * pz); e.setAttribute('ry', w * 0.132 * pz); e.setAttribute('fill', '#0A0F17');
+              pc.appendChild(e);
+            });
+            pup = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(pc));
+            lidsUri = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(lc));
+          }
+        }
+      } catch (e) {}
+      // where the head sits inside the drawing (fractions of its width), so it can be set a fixed gap in from the page edge
+      let hb = null;
+      try {
+        const vb2 = (root.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+        const w2 = vb2.length === 4 ? vb2[2] : parseFloat(root.getAttribute('width')) || 100, h2 = vb2.length === 4 ? vb2[3] : parseFloat(root.getAttribute('height')) || 100;
+        const host2 = document.createElement('div');
+        host2.style.cssText = 'position:absolute;left:-99999px;top:0;visibility:hidden;pointer-events:none';
+        const probe2 = root.cloneNode(false);
+        probe2.setAttribute('width', 1000); probe2.setAttribute('height', 1000 * h2 / w2); probe2.removeAttribute('style');
+        probe2.appendChild(kids[di].cloneNode(true));
+        const gg = kids[gi].cloneNode(true); probe2.appendChild(gg);
+        host2.appendChild(probe2); document.body.appendChild(host2);
+        const pr2 = probe2.getBoundingClientRect(), gr2 = gg.getBoundingClientRect();
+        if (pr2.width > 0 && gr2.width > 0) hb = { l: (gr2.left - pr2.left) / pr2.width, r: (gr2.right - pr2.left) / pr2.width };
+        document.body.removeChild(host2);
+      } catch (e) {}
+      return { body: uri(kids.slice(0, gi)), head: uri([kids[gi], kids[di]]), eyes: lidsUri || uri(eyeNodes), pup: pup, bw: bwF, hb: hb };
+    };
+    try {
+      Promise.all(Object.keys(ids).map(k => fetch(ids[k]).then(r => r.text()).then(t => [k, split(t, k)]))).then(arr => {
+        const ws = {};
+        arr.forEach(a => { if (a[1]) ws[a[0]] = a[1]; });
+        if (ws.alva && ws.claudio) this.setState({ ws: ws });
+      }).catch(() => {});
+    } catch (e) {}
+  }
+  componentDidMount() {
+    this.loadWolves();
+    this.onKey = (e) => { if (e.key === 'Escape') this.closeFilm(); };
+    try { window.addEventListener('keydown', this.onKey); } catch (e) {}
+    let reduced = false;
+    try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    this.reduced = reduced;
+    try {
+      const rootEl = document.getElementById('vt-b-root');
+      if (rootEl && window.ResizeObserver) { this._ro = new ResizeObserver(() => this.measure()); this._ro.observe(rootEl); }
+    } catch (e) {}
+    this.measure();
+    if (reduced) this.introOn = false;
+    const TAU = Math.PI * 2, INTRO = 2.8;
+    const loop = (now) => {
+      const dt = this.last ? Math.min((now - this.last) / 1000, 0.05) : 0;
+      this.last = now;
+      this.fc = (this.fc || 0) + 1;
+      if (!this._ro && this.fc % 60 === 1) this.measure();
+      {
+        const speed = this.props.spinSpeed ?? 0.022;
+        const target = (!reduced && (this.state.view !== 'sky' || this.state.hot === null) && !this.drag) ? 1 : 0;
+        this.f += (target - this.f) * (1 - Math.exp(-dt / 0.33));
+        if (!this.drag) {
+          const damp = Math.exp(-dt / 0.55);
+          this.vy *= damp; this.vp *= damp;
+          this.yaw += (this.vy + speed * this.dir * this.f) * dt;
+          this.pitchOff += this.vp * dt;
+          if (Math.abs(this.vp) < 0.08) {
+            const n = Math.round(this.pitchOff / TAU) * TAU;
+            this.pitchOff += (n - this.pitchOff) * (1 - Math.exp(-dt / 0.9));
+          }
+        }
+        let intro = 0;
+        if (this.introOn) {
+          this.introT += dt;
+          const k = Math.min(this.introT / INTRO, 1);
+          const e0 = Math.pow(2, -9);
+          intro = -((Math.pow(2, -9 * k) - e0) / (1 - e0)) * Math.PI; // very quick start, long soft landing; same direction as the idle drift
+          this.introVal = intro;
+          if (k >= 1) { this.introOn = false; this.introVal = 0; }
+        }
+        const p = this.pitchOff, ang = this.yaw + intro;
+        const idle = !(this.drag || this.introOn || Math.abs(this.vy) > 0.05 || Math.abs(this.vp) > 0.05);
+        const gap = idle ? (this.state.view === 'sky' ? 48 : 100) : 0;
+        if ((Math.abs(ang - this.shown.a) > 1e-5 || Math.abs(p - this.shown.p) > 1e-5) && now - (this._pT || 0) >= gap && now - (this._scT || -1e9) > 250) {
+          this._pT = now; this.shown = { a: ang, p: p };
+          this._ang = ang; this._pit = p;
+          this.paintSky();
+        }
+      }
+      this.raf = requestAnimationFrame(loop);
+    };
+    this.raf = requestAnimationFrame(loop);
+    try {
+      const sc = document.getElementById('vt-about');
+      if (sc) sc.addEventListener('scroll', () => {
+        this._scT = performance.now();
+        if (this._sq) return;
+        this._sq = true;
+        requestAnimationFrame(() => { this._sq = false; const v = this._wolves ? sc.scrollTop : Math.min(13, Math.round(sc.scrollTop)); if (v !== (this.state.sy || 0)) this.setState({ sy: v }); });
+      }, { passive: true });
+    } catch (e) {}
+  }
+  componentWillUnmount() {
+    if (this.raf) cancelAnimationFrame(this.raf);
+    try { if (this._ro) this._ro.disconnect(); } catch (e) {}
+    try { window.removeEventListener('keydown', this.onKey); } catch (e) {}
+  }
+  _tab(nf, nd) {
+    // fixed 3D positions of the filler and dust stars (same random sequence as the template render), built once
+    const key = nf + '|' + nd;
+    if (this._tabK === key) return this._tabV;
+    let seed = 23;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    const f = new Float64Array(nf * 3);
+    for (let i = 0; i < nf; i++) {
+      const u = rnd() * 2 - 1, a = rnd() * Math.PI * 2, r = 0.9 + rnd() * 0.25, k = Math.sqrt(1 - u * u);
+      f[i * 3] = r * k * Math.cos(a); f[i * 3 + 1] = r * u * 0.8; f[i * 3 + 2] = r * k * Math.sin(a);
+      rnd(); rnd(); rnd();
+    }
+    let seed2 = 5;
+    const rnd2 = () => { seed2 = (seed2 * 16807) % 2147483647; return seed2 / 2147483647; };
+    const d = new Float64Array(nd * 3);
+    for (let i = 0; i < nd; i++) {
+      const rad = Math.sqrt(rnd2()) * 1.2, a = rnd2() * Math.PI * 2;
+      d[i * 3] = rad * Math.cos(a) * 1.5; d[i * 3 + 1] = (rnd2() * 2 - 1) * 1.0; d[i * 3 + 2] = rad * Math.sin(a);
+      rnd2(); rnd2(); rnd2();
+    }
+    this._tabK = key; this._tabV = { f: f, d: d };
+    return this._tabV;
+  }
+  _bind() {
+    const P = this._skyP, q = (k, i) => document.querySelector('[data-' + k + '="' + i + '"]');
+    const E = { f: [], d: [], sn: [], sc: [], sl: [], sk: [] };
+    const clear = (e) => { if (e) { e._t = e._o = e._z = e._l = undefined; } return e; };
+    for (let i = 0; i < P.nf; i++) E.f.push(clear(q('sf', i)));
+    for (let i = 0; i < P.nd; i++) E.d.push(clear(q('sd', i)));
+    for (let i = 0; i < P.nn; i++) { E.sn.push(clear(q('sn', i))); E.sc.push(clear(q('sc', i))); E.sl.push(clear(q('sl', i))); }
+    for (let i = 0; i < P.nl; i++) E.sk.push(q('sk', i));
+    this._els = E;
+  }
+  paintSky() {
+    // The stars are moved straight in the DOM; the component is not re-rendered for the drift.
+    // Per frame: only the projection of ~100 fixed points, no objects or strings built that are not written.
+    const P = this._skyP;
+    if (!this._calcSky || !P) return;
+    const probe = this._els && (this._els.d[0] || this._els.f[0]);
+    if (!probe || !probe.isConnected) this._bind();
+    const E = this._els, T = this._tab(P.nf, P.nd);
+    const ang = this._ang || 0, tilt = 0.28 + (this._pit || 0);
+    const cT = Math.cos(ang), sT = Math.sin(ang), cP = Math.cos(tilt), sP = Math.sin(tilt);
+    const CX = P.CX, CY = P.CY, SX = P.SX, SY = P.SY, W = P.W, HH = P.HH, fp = T.f, dp = T.d;
+    for (let i = 0; i < P.nf; i++) {
+      const e = E.f[i]; if (!e) continue;
+      const px = fp[i * 3], py = fp[i * 3 + 1], pz = fp[i * 3 + 2];
+      const x1 = px * cT + pz * sT, z1 = -px * sT + pz * cT, y2 = py * cP - z1 * sP, z2 = py * sP + z1 * cP;
+      const sc = 2.6 / (2.6 - z2), dep = Math.max(0, Math.min(1, (z2 + 1.2) / 2.4));
+      const t = 'translate(' + Math.round((CX + x1 * SX * sc) * 10) / 10 + 'px,' + Math.round((CY + y2 * SY * sc) * 10) / 10 + 'px) scale(' + Math.round(sc * bgk(sc) * 1000) / 1000 + ')';
+      if (e._t !== t) { e._t = t; e.style.transform = t; }
+      const o = String(Math.round((0.4 + 0.5 * dep) * 100) / 100);
+      if (e._o !== o) { e._o = o; e.style.opacity = o; }
+      const z = Math.round(z2 * 100) + 200;
+      if (e._z === undefined || Math.abs(z - e._z) >= 6) { e._z = z; e.style.zIndex = z; }
+    }
+    for (let i = 0; i < P.nd; i++) {
+      const e = E.d[i]; if (!e) continue;
+      const px = dp[i * 3], py = dp[i * 3 + 1], pz = dp[i * 3 + 2];
+      const x1 = px * cT + pz * sT, z1 = -px * sT + pz * cT, y2 = py * cP - z1 * sP, z2 = py * sP + z1 * cP;
+      const sc = 2.6 / (2.6 - z2), dep = Math.max(0, Math.min(1, (z2 + 1.2) / 2.4));
+      const t = 'translate(' + Math.round((50 + x1 * sc * 36.1) / 100 * W * 10) / 10 + 'px,' + Math.round((50 + y2 * sc * 50) / 100 * HH * 10) / 10 + 'px) scale(' + Math.round(sc * bgk(sc) * 1000) / 1000 + ')';
+      if (e._t !== t) { e._t = t; e.style.transform = t; }
+      const o = String(Math.round((0.3 + 0.5 * dep) * 100) / 100);
+      if (e._o !== o) { e._o = o; e.style.opacity = o; }
+    }
+    const m = this._calcSky(this._ang || 0, this._pit || 0, true);
+    for (let i = 0; i < m.nodes.length; i++) {
+      const n = m.nodes[i];
+      const e = E.sn[i];
+      if (e) {
+        const t = 'translate(' + Math.round(n.x) + 'px,' + Math.round(n.y) + 'px)';
+        if (e._t !== t) { e._t = t; e.style.transform = t; }
+        if (e._z === undefined || Math.abs(n.z - e._z) >= 6) { e._z = n.z; e.style.zIndex = n.z; }
+      }
+      const c = E.sc[i];
+      if (c) {
+        const t = 'scale(' + n.k + ')';
+        if (c._t !== t) { c._t = t; c.style.transform = t; }
+        const o = String(n.o);
+        if (c._o !== o) { c._o = o; c.style.opacity = o; }
+      }
+      const l = E.sl[i];
+      if (l) {
+        const lf = Math.round(n.offs) + 'px';
+        if (l._l !== lf) { l._l = lf; l.style.left = lf; }
+        const o = String(n.labelO);
+        if (l._o !== o) { l._o = o; l.style.opacity = o; }
+      }
+    }
+    for (let i = 0; i < m.lines.length; i++) {
+      const l = m.lines[i], e = E.sk[i];
+      if (e) { e.setAttribute('x1', l.x1); e.setAttribute('y1', l.y1); e.setAttribute('x2', l.x2); e.setAttribute('y2', l.y2); e.setAttribute('stroke-opacity', l.o); }
+    }
+  }
+  measure() {
+    try {
+      const el = document.getElementById('vt-b-root');
+      const w = el ? el.clientWidth : window.innerWidth;
+      const h = el ? el.clientHeight : 900;
+      if (w && h && (w !== this.state.w || h !== this.state.h)) this.setState({ w: w, h: h });
+    } catch (e) {}
+  }
+  dragBy(x, y, k) {
+    const now = performance.now();
+    const dtS = Math.max((now - this.lt) / 1000, 0.008);
+    const ry = ((x - this.lx) / k) * 0.006;
+    this.yaw += ry;
+    const cap = (v) => Math.max(-8, Math.min(8, v));
+    this.vy = cap(0.6 * this.vy + 0.4 * (ry / dtS));
+    this.lx = x; this.ly = y; this.lt = now;
+  }
+  openFilm(e, d) {
+    if (e && e.preventDefault) e.preventDefault();
+    if (d.video) { this.prevStop(); this.setState({ film: d.id, fi: 0, hot: null }); }
+  }
+  prevPlay(id) {
+    try {
+      this.prevStop();
+      const v = document.querySelector('#vt-prev [data-pv="' + id + '"]');
+      if (v) { v.muted = true; v.currentTime = 0; const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+    } catch (e) {}
+  }
+  prevStop() {
+    try { document.querySelectorAll('#vt-prev video').forEach(v => { if (!v.paused) v.pause(); }); } catch (e) {}
+  }
+  closeFilm() { if (this.state.film !== null) this.setState({ film: null }); }
+  startDrag(target, x, y) {
+    if (this.state.view === 'about' || this.state.view === 'contact' || this.state.film !== null) return;
+    if (target && target.closest && target.closest('a, button')) return;
+    this.drag = true; this.lx = x; this.ly = y; this.lt = performance.now();
+    this.vy = 0; this.vp = 0;
+    this.yaw += this.introVal || 0; this.introVal = 0; this.introOn = false;
+    this.setState({ dragging: true });
+  }
+  playIntro() {
+    if (this.reduced) return;
+    this.yaw += this.introVal || 0; this.introVal = 0;
+    this.introOn = true; this.introT = 0; this.pitchOff = 0; this.vp = 0;
+  }
+  renderVals() {
+    const s = this.state;
+    // Featured projects. yt = YouTube ids (unlisted), in order; prev = hover clip; cr = credit rows under the film; mine = our part. A project without a film is not clickable.
+    const data = [
+      { id: 1, title: 'Lootbox', client: 'Klarna, Gymgrossisten', agency: '', p: [-0.72, -0.1, 0.2], year: '2024', yt: ['JZb7riTELYE'], prev: 'assets/klarna-lootbox.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, VFX, Grade, Motion' },
+      { id: 2, title: 'Länge Leve Tekniken', client: 'Elgiganten', agency: '', p: [-0.3, -0.55, -0.5], year: '2025', yt: ['-sKX6KPfHPQ', 'nbxuADVK-TE', 'uI2jI-xwuQg'], prev: 'assets/elgiganten.mp4', cr: [['Agency', 'Leo'], ['Production', 'NewNew'], ['Director', 'Filip Tellander']], mine: 'Online, VFX' },
+      { id: 3, title: 'Dungeons II Release Trailer', client: 'Minecraft', agency: '', p: [0.15, 0.1, 0.6], year: '2026', yt: ['nHW7oH_kZd4'], prev: 'assets/minecraft.mp4', cr: [['Agency', 'Mojang'], ['Production', 'Rabbits Foot'], ['Art director', 'Johan Aronsson'], ['Producer', 'Sara Sundgren']], mine: 'Offline, Online, Sound' },
+      { id: 5, title: 'Kånken', client: 'Fjällräven', agency: '', p: [-0.45, 0.5, -0.3], year: '2025', yt: ['38ttgG66i4c'], prev: 'assets/fjallraven.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
+      { id: 6, title: 'Home Of Safety', client: 'Sektor Alarm', agency: '', p: [0.0, 0.62, -0.62], year: '2022', yt: ['9eS1Uaz68aY'], prev: 'assets/sektor-alarm.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['DoP', 'Karl-Fredrik von Hausswolff']], mine: 'Online, Motion' },
+      { id: 7, title: 'Kundägt Betyder Återbäring', client: 'Länsförsäkringar', agency: '', p: [0.5, 0.45, 0.3], year: '2025', yt: ['bwyj8eokqR8', 'rQyUh5lrqcQ', 'MA_BNJal84U'], prev: 'assets/lansforsakringar.mp4', cr: [['Agency', 'Byn'], ['Production', 'Lavette'], ['Project manager', 'Maria Kufver'], ['', 'Tobias Skullman'], ['', 'Fanny Johannesson']], mine: 'Online' },
+      { id: 8, title: 'Sweet Lovin', client: '7-Eleven', agency: '', p: [0.85, 0.1, -0.5], year: '2021', yt: ['rS7o92cYLCA', 'jKDZftK-kTo'], prev: 'assets/7-eleven.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['Creative director', 'Joakim Khoury'], ['Art director', 'Andreas Karlsson'], ['Copywriter', 'Noah Bramme']], mine: 'Offline, Online' },
+      { id: 9, title: 'Lunar + SAS', client: 'SAS, Lunar', agency: '', p: [-0.9, 0.35, 0.0], year: '2024', yt: ['xmtGscw4ByE'], prev: 'assets/sas.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
+      { id: 10, title: 'Solen', client: 'Yukimi', agency: '', p: [0.3, -0.7, 0.4], year: '2026', yt: ['YnM18sw5BnI'], prev: 'assets/yukimi.mp4', cr: [['Director & choreographer', 'Mona Namér'], ['Post', 'Tint Post']], mine: 'Online, VFX' },
+      { id: 11, title: 'Babygirl', client: 'Linnea Awad', agency: '', p: [-0.1, 0.0, -0.85], year: '2026', yt: ['8AdfOUme13s'], prev: 'assets/babygirl.mp4', cr: [['Production', 'B-Reel Films'], ['Director', 'Michael Sjösten'], ['Post', 'Company 3']], mine: 'Online, VFX' },
+      { id: 12, title: 'Obsession', client: 'Juli Capelius', agency: '', p: [0.78, -0.42, 0.1], year: '2024', yt: ['k4GlSZeGT-A'], prev: 'assets/juli-capelius.mp4', cr: [['Director & producer', 'Robin Smed']], mine: 'Grade' }
+    ];
+    data.forEach(d => { d.video = d.yt.length > 0; });
+    data.forEach(d => { d.at = d.agency ? ' \u00b7 ' + d.agency : ''; });
+    const pairs = [[1, 2], [2, 3], [1, 5], [5, 6], [6, 7], [7, 8], [3, 7], [1, 9], [9, 5], [10, 3], [10, 2], [11, 6], [12, 10], [12, 8]];
+
+    const W = s.w || 1440, HH = s.h || 900;
+    const narrow = W < 700;
+    const TOPN = 88;
+    const stageH = Math.max(400, HH - 200);
+    const sky = s.view === 'sky';
+    const page = s.view === 'about' || s.view === 'contact';
+    if (page) this.lastPage = s.view;
+    const pg = this.lastPage || 'about';
+    // label width from the actual text, so the cloud is sized to never need a label on the other side
+    const lw = Math.max.apply(null, data.map(d => Math.max(d.title.length * 7.8, (d.client + d.at).length * 6.6)));
+    const labelW = narrow ? 150 : Math.ceil(lw + 34), edge = narrow ? 14 : 24;
+    const xl = narrow ? edge + 6 : edge, xr = narrow ? W - edge - 36 : W - edge - labelW;
+    const CX = narrow ? W / 2 - 8 : W / 2 - 20, CY = stageH / 2;
+    // desktop: the cloud grows with the width of the page; labels are kept on screen per node (below), not by shrinking the whole system
+    const SX = narrow ? Math.min((xr - CX) / 1.07, (CX - xl) / 1.07) : Math.min(0.42 * W, 1100, (CX - xl) / 1.07);
+    const ymul = narrow ? 1.5 : 1;
+    const SY = (narrow ? stageH * 0.4 : stageH * 0.386) * ymul;
+    const calcSky = (ang, pit, only) => {
+    const th = ang, tilt = 0.28 + pit;
+    const cT = Math.cos(th), sT = Math.sin(th), cP = Math.cos(tilt), sP = Math.sin(tilt);
+    const project = (p) => {
+      const x1 = p[0] * cT + p[2] * sT;
+      const z1 = -p[0] * sT + p[2] * cT;
+      const y2 = p[1] * cP - z1 * sP;
+      const z2 = p[1] * sP + z1 * cP;
+      const sc = 2.6 / (2.6 - z2);
+      const depth = Math.max(0, Math.min(1, (z2 + 1.2) / 2.4));
+      return { x: CX + x1 * SX * sc, y: CY + y2 * SY * sc, sc, depth, z: Math.round(z2 * 100) + 200 };
+    };
+    // one glow recipe for every star on the page
+    const glow = (size, a) => {
+      return '0 0 ' + (size * 1.4).toFixed(1) + 'px ' + (size * 0.2).toFixed(1) + 'px rgba(255,255,255,' + (0.9 * a).toFixed(2) + '),' +
+        '0 0 ' + (size * 4.5).toFixed(1) + 'px ' + (size * 0.7).toFixed(1) + 'px rgba(205,222,255,' + (0.38 * a).toFixed(2) + '),' +
+        '0 0 ' + (size * 11).toFixed(1) + 'px ' + (size * 1.4).toFixed(1) + 'px rgba(170,195,255,' + (0.13 * a).toFixed(2) + '),' +
+        '0 0 ' + (size * 7.5).toFixed(1) + 'px ' + (size * 1.8).toFixed(1) + 'px rgba(255,140,90,' + (0.05 * a).toFixed(3) + ')';
+    };
+    const GL = this._gl || (this._gl = { n: glow(4.6, 0.85), nh: glow(4.6, 1) });
+    const pr = {};
+    data.forEach(d => {
+      const q = project(d.p);
+      // soft limit on the right: a node eases against the edge so its own label always fits, and never switches side
+      const off = 22 + (4.6 * q.sc) / 2 + 7;
+      const own = Math.max(d.title.length * 7.8, (d.client + d.at).length * 6.6);
+      const lim = W - edge - off - (narrow ? Math.min(own, labelW - 34) : own), k = 80;
+      if (q.x > lim - k) q.x = lim - k + k * Math.tanh((q.x - (lim - k)) / k);
+      if (narrow) {
+        // stay inside the screen: never above the header, never past the left edge or the bottom
+        if (q.x < 30 + 40) q.x = 70 - 40 * Math.tanh((70 - q.x) / 40);
+        const hr = Math.max(60, Math.min(CY - (TOPN + 34 - 100), HH - 100 - 100 - CY));
+        q.y = CY + hr * Math.tanh((q.y - CY) / hr);
+      }
+      pr[d.id] = q;
+    });
+    const nodes = data.map((d, i) => {
+      const q = pr[d.id];
+      const hot = sky && s.hot === d.id;
+      const size = 4.6 * q.sc * (hot ? 1.35 : 1);
+      return {
+        ...d, i: i,
+        x: +q.x.toFixed(1), y: +q.y.toFixed(1), z: hot ? 400 : q.z, lpe: hot ? 'auto' : 'none',
+        s: 4.6, h: 2.3, k: +(q.sc * (hot ? 1.35 : 1)).toFixed(3),
+        o: +(0.55 + 0.45 * q.depth).toFixed(2),
+        shadow: GL[hot ? 'nh' : 'n'],
+        offs: +(22 + size / 2 + 7).toFixed(1),
+        pe: sky ? 'auto' : 'none', ti: sky ? 0 : -1,
+        ws: narrow ? 'normal' : 'nowrap', lmax: narrow ? (labelW - 34) + 'px' : 'none',
+        labelO: sky ? (s.hot === null || hot ? +(0.35 + 0.65 * q.depth).toFixed(2) : 0.2) : 0,
+        anim: d.video ? 'twsoft' : 'tw',
+        dur: +(3 + (i % 4) * 0.8).toFixed(1),
+        delay: +(i * 0.5).toFixed(2),
+        open: (e) => this.openFilm(e, d),
+        enter: () => { if (this.state.view === 'sky') { this.setState({ hot: d.id }); this.prevPlay(d.id); } },
+        leave: () => { if (this.state.hot !== null) { this.setState({ hot: null }); this.prevStop(); } }
+      };
+    });
+    {
+      const R = nodes.map(n => {
+        const own = Math.max(n.title.length * 7.8, (n.client + n.at).length * 6.6);
+        return { n: n, l: n.x + n.offs, t: n.y - (narrow ? 30 : 20), w: narrow ? Math.min(own, labelW - 34) : own, h: narrow ? 56 : 40, d: sky && s.hot === n.id ? 9 : pr[n.id].depth };
+      });
+      R.forEach((a, i) => R.forEach((b, j) => {
+        if (j <= i) return;
+        if (a.l < b.l + b.w + 6 && b.l < a.l + a.w + 6 && a.t < b.t + b.h && b.t < a.t + a.h) (a.d < b.d ? a : b).n.labelO = 0;
+      }));
+    }
+    const lines = pairs.map((p, li) => {
+      const a = pr[p[0]], b = pr[p[1]];
+      const hot = sky && (s.hot === p[0] || s.hot === p[1]);
+      return {
+        i: li, x1: +a.x.toFixed(1), y1: +a.y.toFixed(1), x2: +b.x.toFixed(1), y2: +b.y.toFixed(1),
+        o: +((0.1 + 0.28 * (a.depth + b.depth) / 2) + (hot ? 0.2 : 0)).toFixed(2)
+      };
+    });
+    let seed = 23;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    const fillers = only ? [] : Array.from({ length: narrow ? 20 : 28 }, (_, fi) => {
+      const u = rnd() * 2 - 1, a = rnd() * Math.PI * 2, r = 0.9 + rnd() * 0.25;
+      const k = Math.sqrt(1 - u * u);
+      const q = project([r * k * Math.cos(a), r * u * 0.8, r * k * Math.sin(a)]);
+      const base = 1.6 + rnd() * 1.6;
+      return {
+        i: fi, x: +q.x.toFixed(1), y: +q.y.toFixed(1), z: q.z,
+        s: +base.toFixed(2), h: +(base / 2).toFixed(2), k: +(q.sc * bgk(q.sc)).toFixed(3),
+        o: +(0.4 + 0.5 * q.depth).toFixed(2),
+        shadow: glow(base * 1.4, 0.9),
+        dur: +(2.6 + rnd() * 3.4).toFixed(1), delay: +(rnd() * 3).toFixed(1)
+      };
+    });
+    let seed2 = 5;
+    const rnd2 = () => { seed2 = (seed2 * 16807) % 2147483647; return seed2 / 2147483647; };
+    const dust = only ? [] : Array.from({ length: narrow ? 28 : 70 }, (_, di) => {
+      const rad = Math.sqrt(rnd2()) * 1.2, a = rnd2() * Math.PI * 2;
+      const q = project([rad * Math.cos(a) * 1.5, (rnd2() * 2 - 1) * 1.0, rad * Math.sin(a)]);
+      const base = 1 + rnd2() * 1.2;
+      return {
+        i: di, x: +((50 + (q.x - CX) / SX * 36.1) / 100 * W).toFixed(1), y: +((50 + (q.y - CY) / SY * 50) / 100 * HH).toFixed(1),
+        s: +base.toFixed(2), h: +(base / 2).toFixed(2), k: +(q.sc * bgk(q.sc)).toFixed(3),
+        o: +(0.3 + 0.5 * q.depth).toFixed(2), z: q.z,
+        shadow: glow(base * 1.4, 0.7),
+        dur: +(2.8 + rnd2() * 4).toFixed(1), delay: +(rnd2() * 4).toFixed(1), anim: ''
+      };
+    });
+    dust.forEach(d => { d.anim = d.i % 2 ? 'none' : 'tw ' + d.dur + 's ease-in-out ' + d.delay + 's infinite'; });
+    return { nodes, lines, fillers, dust };
+    };
+    this._calcSky = calcSky;
+    this._skyP = { nn: data.length, nl: pairs.length, CX: CX, CY: CY, SX: SX, SY: SY, W: W, HH: HH, nf: narrow ? 20 : 28, nd: narrow ? 28 : 70 };
+    this._els = null;
+    const SK = calcSky(this._ang || 0, this._pit || 0);
+    const nodes = SK.nodes, lines = SK.lines, fillers = SK.fillers, dust = SK.dust;
+    const rows = data.map((d, i) => ({
+      ...d,
+      fo: s.view === 'list' ? 1 : 0, fy: s.view === 'list' ? 0 : 16, ti: s.view === 'list' ? 0 : -1,
+      tr: s.view === 'list' ? ('opacity 1.1s cubic-bezier(0.08,0.9,0.2,1) ' + (0.05 + i * 0.075).toFixed(3) + 's, transform 1.2s cubic-bezier(0.08,0.9,0.2,1) ' + (0.05 + i * 0.075).toFixed(3) + 's') : 'opacity .3s ease, transform .3s ease',
+      opacity: s.hot === null || s.hot === d.id ? 1 : 0.3,
+      nameColor: d.video ? '#F5F5F5' : '#8791A1',
+      open: (e) => this.openFilm(e, d),
+      enter: () => { if (this.state.view === 'list') { this.setState({ hot: d.id }); this.prevPlay(d.id); } },
+      leave: () => { if (this.state.hot !== null) { this.setState({ hot: null }); this.prevStop(); } }
+    }));
+    const E = 'cubic-bezier(0.08,0.9,0.2,1)';
+    const L = narrow ? {
+      about: { alva: { top: 14, w: 24 }, claudio: { top: 10, w: 22 }, win: [50, 18, 24, 1] },
+      contact: { alva: { top: 8, w: 32.78 }, claudio: { top: 64, w: 31.05 }, win: [50, 26, 28, -2] }
+    } : {
+      about: { alva: { top: 46, w: 9.49 }, claudio: { top: 44, w: 8.63 }, win: [50, 20, 15, 1] },
+      contact: { alva: { top: 16, w: 16.39 }, claudio: { top: 50, w: 15.53 }, win: [50, 26, 14, -2] }
+    };
+    const about = s.view === 'about', who = s.who || 'claudio';
+    const aW = narrow ? Math.max(240, W - 40) : Math.round(Math.min(470, Math.max(360, W * 0.34)));
+    const aL = narrow ? Math.round((W - aW) / 2) : Math.round(W * 0.17);
+    const aT = Math.max(110, Math.round((HH - 560) / 2 - HH * 0.03));
+    const phA = aL + aW + 36;
+    const nowT = performance.now();
+    if (about && !this._wasAbout) this._aboutT = nowT;
+    this._wasAbout = about;
+    const ent = about && nowT - (this._aboutT || 0) < 1600;
+    const pd = !about ? [0, 0, 0] : ent ? [0.55, 0.67, 0.79] : [0.04, 0.12, 0.2];
+    const phS = Math.round(Math.max(200, Math.min(560, W * 0.33, W - phA - W * 0.05)));
+    // photo: one 4:5 slideshow per person, sized to fit under the tabs
+    const phSt = Math.round(Math.max(160, Math.min(phS, (HH - aT - 40) / 1.25)));
+    const ws = s.ws;
+    const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+    const WOLVES = false; // the wolf heads on About are switched off for now; set to true to bring them back
+    this._wolves = WOLVES;
+    const FACES = false; // wolf faces (brows + pupils) are switched off for now; set to true to bring them back
+    const wdef = {
+      alva: { orig: 'assets/wolf-alva.svg', side: 'right', sg: 1, near: 37, far: 51, z: 2, exl: 0.595, eyl: 0.31, aP: 'wkA 12.5s ease-in-out infinite', aH: 'whA 8.3s ease-in-out infinite', aB: 'wkBl 5.7s linear infinite', ho: '60% 47%', eo: '59% 31%', hit: [26, 0, 74, 52], pick: () => this.setState({ who: 'alva' }) },
+      claudio: { orig: 'assets/wolf-claudio.svg', side: 'left', sg: -1, near: 58, far: 50, z: 3, exl: 0.27, eyl: 0.26, aP: 'wkB 14.1s ease-in-out -4s infinite', aH: 'whB 9.7s ease-in-out -2s infinite', aB: 'wkBl 7.3s linear -2.1s infinite', ho: '28% 45%', eo: '27% 26%', hit: [0, 0, 58, 46], pick: () => this.setState({ who: 'claudio' }) }
+    };
+    const wolves = ['claudio', 'alva'].map((k, i) => {
+      const d = wdef[k], c = L.about[k], dl = (i * 0.1).toFixed(2) + 's', have = !!(ws && ws[k]);
+      // heads float: each one is set a fixed gap in from the page edge (measured from the head drawing); old neck-based offsets are the fallback
+      const wpx = c.w / 100 * W, asp = k === 'alva' ? 601 / 395 : 643 / 515;
+      const topPx = narrow ? TOPN + c.top - (s.sy || 0) : HH * c.top / 100;
+      const sc = about ? (who === k ? (k === 'claudio' ? 1.5 : 1.25) : 0.75) : 1;
+      const hbb = have && ws[k].hb;
+      const aOut = hbb ? (d.side === 'right' ? hbb.l : 1 - hbb.r) : null;
+      const GAP = Math.max(22, W * 0.03);
+      const innP = about ? (aOut !== null ? (aOut * sc - GAP / wpx) * 100 : (who === k ? d.near : d.far)) : 115;
+      const inn = d.sg * innP;
+      // eyes: rest on the middle of the page (the text); when the pointer is near they follow it
+      const shiftPx = (about ? d.sg * innP : 0) / 100 * wpx;
+      const imgL = (d.side === 'left' ? 0 : W - wpx * sc) + shiftPx;
+      const exs = imgL + (1 - d.exl) * wpx * sc, eys = topPx + wpx * asp / 2 + (d.eyl - 0.5) * wpx * asp * sc;
+      const near = s.inside && Math.hypot(s.mx - exs, s.my - eys) < W * 0.5;
+      const tx = near ? s.mx : W / 2, ty = near ? s.my : HH * 0.62;
+      const cl = (v) => Math.max(-1, Math.min(1, v));
+      const bwP = have && ws[k].bw ? ws[k].bw * 100 : 14;
+      const eX = -cl((tx - exs) / (W * 0.22)) * 0.15 * bwP, eY0 = cl((ty - eys) / (HH * 0.25)) * 0.12 * bwP, eY = (k === 'alva' && eY0 < 0) ? eY0 * 0.15 : (k === 'alva' && eY0 > 0) ? eY0 * 0.45 : (k === 'claudio' && eY0 > 0) ? eY0 * 0.5 : eY0;
+      return {
+        ex: +eX.toFixed(2), ey: +eY.toFixed(2),
+        hx: +(k === 'claudio' ? Math.max(-cl((tx - exs) / (W * 0.22)) * 6, -1.5) + 2 : -cl((tx - exs) / (W * 0.22)) * 6).toFixed(2), hy: +(k === 'alva' ? 2 + Math.max(cl((ty - eys) / (HH * 0.25)) * 3, -1) : cl((ty - eys) / (HH * 0.25)) * 3).toFixed(2),
+        px: +(-cl((tx - exs) / (W * 0.22)) * 3).toFixed(2), py: +(cl((ty - eys) / (HH * 0.25)) * 1.5).toFixed(2),
+        side: d.side, top: narrow ? topPx.toFixed(1) + 'px' : c.top + '%', w: c.w, z: d.z,
+        o: about && WOLVES ? (narrow ? Math.max(0, Math.min(1, 1 - (s.sy || 0) / 48)) : 1) : 0,
+        tx: 'translateX(' + inn + '%) scale(' + sc + ')', org: d.side + ' 50%',
+        tr: about ? ('transform 1.4s ' + E + ' ' + dl + ', opacity ' + (narrow && (s.sy || 0) > 2 ? '.12s linear' : '.5s ease ' + dl)) : 'transform .7s cubic-bezier(0.6,0,0.9,0.4), opacity .2s ease .5s',
+        sel: 'scaleX(-1)',
+        bo: have ? 0 : 1,
+        body: have ? ws[k].body : d.orig, head: have ? ws[k].head : BLANK, eyes: have && FACES ? ws[k].eyes : BLANK, pup: have && FACES && ws[k].pup ? ws[k].pup : BLANK,
+        hv: have ? 'block' : 'none',
+        aPeek: d.aP, aHead: d.aH, aBlink: d.aB, headOrigin: d.ho, eyeOrigin: d.eo,
+        hitL: d.hit[0], hitT: d.hit[1], hitW: d.hit[2], hitH: d.hit[3],
+        pe: about && WOLVES ? 'auto' : 'none', pick: (e) => { if (e && e.preventDefault) e.preventDefault(); d.pick(); }
+      };
+    });
+    const wn = L[pg].win, wdl = '0.2s';
+    const win = {
+      x: wn[0], y: wn[1], w: wn[2], rot: wn[3],
+      o: page ? 1 : 0, dy: page ? 0 : 30, sc: page ? 1 : 0.94,
+      tr: page ? ('left 1.3s ' + E + ' ' + wdl + ', top 1.3s ' + E + ' ' + wdl + ', width 1.3s ' + E + ' ' + wdl + ', transform 1.3s ' + E + ' ' + wdl + ', opacity 1s ease ' + wdl) : 'opacity .3s ease, transform .3s ease'
+    };
+    const fd = s.film !== null ? data.find(d => d.id === s.film) : null;
+    const pw = Math.round(Math.min(W * (narrow ? 0.94 : 0.92), (HH - (narrow ? 230 : 250)) * 16 / 9));
+    const ytsrc = (id, auto) => 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&playsinline=1&modestbranding=1' + (auto ? '&autoplay=1' : '');
+    const fh = Math.round(pw * 9 / 16);
+    // first film plays at once; any further films of the project sit under it, in order
+    const films = fd ? [{ src: ytsrc(fd.yt[0], true), w: pw, h: fh }] : [];
+    const moreFilms = fd ? fd.yt.slice(1).map(y => ({ src: ytsrc(y, false), w: pw, h: fh })) : [];
+    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: 'Claudio Diez', v: fd.mine.split(', ').join('  \u00b7  ') }]) : [];
+    const previews = narrow ? [] : data.filter(d => d.prev).map(d => ({ i: d.id, src: d.prev, o: s.hot === d.id ? 1 : 0 }));
+    const on = this.props.wolfCursor !== false;
+    return {
+      nodes, lines, fillers, dust, rows, wolves, win, films, moreFilms, filmCells, previews,
+      vtView: fd ? 'film' : s.view,
+      filmO: fd ? 1 : 0, filmPE: fd ? 'auto' : 'none', filmW: pw,
+      filmTitle: fd ? fd.title : '', filmSub: fd ? fd.client + fd.at : '', filmYt: fd ? 'https://youtu.be/' + fd.yt[0] : '#',
+      stop: (e) => { if (e && e.stopPropagation) e.stopPropagation(); },
+      closeFilm: (e) => { if (e && e.preventDefault) e.preventDefault(); this.closeFilm(); },
+      aboutW: aW,
+      aboutTi: about ? 0 : -1,
+      phInD: narrow ? 'block' : 'none', phSideD: narrow ? 'none' : 'block',
+      aboutLeft: aL,
+      phW: phSt,
+      phTop: aT, aboutTopS: narrow ? TOPN + 'px' : aT + 'px', aboutBotS: narrow ? '0px' : 'auto',
+      listPT: narrow ? TOPN : 0, listPB: narrow ? '24px' : '6%',
+      aboutMask: 'none', aboutOv: narrow ? 'auto' : 'visible', aboutTA: narrow ? 'pan-y' : 'none', aboutPB: narrow ? '48px' : '0px', aboutBand: narrow && WOLVES ? 100 : 0,
+      wolfZ: narrow ? 31 : 20, wolfClip: 'none',
+      phAL: phA, phCL: phA,
+      alvaO: about && who === 'alva' ? 1 : 0, claudioO: about && who === 'claudio' ? 1 : 0,
+      alvaSc: about && who === 'alva' ? 'translateX(0%) scale(1)' : 'translateX(34%) scale(0.8)', claudioSc: about && who === 'claudio' ? 'translateX(0%) scale(1)' : 'translateX(-34%) scale(0.8)',
+      alvaPE: who === 'alva' ? 'auto' : 'none', claudioPE: who === 'claudio' ? 'auto' : 'none',
+      alvaC: who === 'alva' ? '#F5F5F5' : '#8791A1', claudioC: who === 'claudio' ? '#F5F5F5' : '#8791A1',
+      pickAlva: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ who: 'alva' }); },
+      pickClaudio: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ who: 'claudio' }); },
+      contactTop: narrow ? '58%' : '58%', cFlow: narrow ? 'column' : 'row', cGap: narrow ? 20 : 56,
+      textBottom: narrow ? 28 : 40,
+      aboutO: s.view === 'about' ? 1 : 0, aboutPE: s.view === 'about' ? 'auto' : 'none',
+      contactO: s.view === 'contact' ? 1 : 0, contactPE: s.view === 'contact' ? 'auto' : 'none', contactTi: s.view === 'contact' ? 0 : -1,
+      aboutTr: s.view === 'about' ? 'opacity 1.2s cubic-bezier(0.22,1,0.36,1) .35s, transform 1.2s cubic-bezier(0.22,1,0.36,1) .35s' : 'opacity .22s ease, transform .22s ease',
+      aboutDy: s.view === 'about' ? 0 : 14,
+      phD1: pd[0] + 's', phD2: pd[1] + 's', phD3: pd[2] + 's', phOd: about ? '.8s' : '.2s', phTd: about ? '1s' : '.35s',
+      contactTr: s.view === 'contact' ? 'opacity .9s ease .45s' : 'opacity .25s ease',
+      starO: sky ? 1 : 0.5,
+      skyO: sky ? 1 : 0, listPE: sky ? 'none' : 'auto', rowGap: narrow ? 6 : 0,
+      rowFlow: narrow ? 'column' : 'row', rowAlign: narrow ? 'flex-start' : 'baseline', rowPad: narrow ? 6 : 5,
+      col1: narrow ? 'auto' : '230px', col2: narrow ? 'auto' : '210px',
+      grainO: Math.min(1, 0.44 * (this.props.grain ?? 1)),
+      isSky: sky, isList: !sky,
+      toggle: () => {
+        const v = this.state.view;
+        if (v === 'sky') this.setState({ view: 'list', hot: null });
+        else { if (v === 'about' || v === 'contact') this.playIntro(); this.setState({ view: 'sky', hot: null }); }
+      },
+      goAbout: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ view: 'about', hot: null }); },
+      goContact: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ view: 'contact', hot: null }); },
+      aboutC: s.view === 'about' ? '#F5F5F5' : '#8791A1',
+      contactC: s.view === 'contact' ? '#F5F5F5' : '#8791A1',
+      home: (e) => { if (e && e.preventDefault) e.preventDefault(); this.playIntro(); this.vy = 0; this.setState({ view: 'sky', hot: null }); },
+      logoIn: () => this.setState({ logoHover: true }),
+      logoOut: () => this.setState({ logoHover: false }),
+      logoGlow: s.logoHover ? 1 : 0,
+      logoSrc: 'assets/logo-off.svg', logoLitSrc: 'assets/logo-lit.svg',
+      down: (e) => { this.startDrag(e.target, e.clientX, e.clientY); },
+      tdown: (e) => { const t = e.touches && e.touches[0]; if (t) this.startDrag(e.target, t.clientX, t.clientY); },
+      tmove: (e) => { const t = e.touches && e.touches[0]; if (t && this.drag) this.dragBy(t.clientX, t.clientY, 1); },
+      padX: narrow ? 20 : 48, padTop: narrow ? 16 : 28,
+      logoW: narrow ? 54 : 75, logoH: narrow ? 48 : 67,
+      navGap: narrow ? 18 : 28,
+      stageH: stageH,
+      up: () => { if (this.drag) { this.drag = false; if (Math.abs(this.vy) > 0.05) this.dir = this.vy > 0 ? 1 : -1; this.setState({ dragging: false }); } },
+      toggleLabel: sky ? 'List' : 'Sky',
+      toggleAria: sky ? 'Switch to list view' : 'Switch to sky view',
+      move: (e) => {
+        const el = e.currentTarget;
+        const now = performance.now();
+        if (!this._rect || now - (this._rT || 0) > 400) { const rr = el.getBoundingClientRect(); this._rect = rr; this._rK = rr.width / (el.offsetWidth || rr.width) || 1; this._rT = now; }
+        const r = this._rect, k = this._rK;
+        if (this.drag) this.dragBy(e.clientX, e.clientY, k);
+        const mx = (e.clientX - r.left) / k, my = (e.clientY - r.top) / k;
+        this._mx = mx; this._my = my;
+        // pointer wolf and preview follow the mouse straight in the DOM; the page itself is not redrawn for every mouse event
+        const cur = this._cur && this._cur.isConnected ? this._cur : (this._cur = document.getElementById('vt-cur'));
+        if (cur) cur.style.transform = 'translate(' + (mx - 1) + 'px,' + (my - 21.4) + 'px)';
+        const pv = this._pv && this._pv.isConnected ? this._pv : (this._pv = document.getElementById('vt-prev'));
+        if (pv) pv.style.transform = 'translate(' + (mx + 28) + 'px,' + (my + 22) + 'px)';
+        if (!this.state.inside) this.setState({ mx: mx, my: my, inside: true });
+        else if (this.state.view === 'about' && now - (this._mT || 0) > 70) { this._mT = now; this.setState({ mx: mx, my: my }); }
+      },
+      leave: () => { if (this.drag) { this.drag = false; if (Math.abs(this.vy) > 0.05) this.dir = this.vy > 0 ? 1 : -1; } this.setState({ inside: false, dragging: false }); },
+      cursorCss: on && !narrow && s.film === null ? 'none' : 'auto',
+      wolfOpacity: on && s.inside && !narrow && s.film === null ? 1 : 0,
+      wolfX: (this._mx ?? s.mx) - 1, wolfY: (this._my ?? s.my) - 21.4,
+      wolfScale: s.hot !== null ? 1.15 : 1,
+      wolfTilt: s.hot !== null ? 19 : 25,
+      windowLit: s.logoHover ? 1 : 0,
+      previewOpacity: s.hot !== null && (s.view === 'sky' || s.view === 'list') && !s.dragging && !narrow ? 1 : 0,
+      previewX: (this._mx ?? s.mx) + 28, previewY: (this._my ?? s.my) + 22
+    };
+  }
+}
+</script>
+</body>
+</html>
