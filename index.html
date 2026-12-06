@@ -120,7 +120,7 @@ a:hover{color:#F5F5F5}
 
 <!-- LIST -->
 <main id="list" style="position: absolute; inset: 0; display: flex; padding-top: {{listPT}}px; padding-bottom: {{listPB}}; box-sizing: border-box; overflow-y: {{aboutOv}}; touch-action: {{aboutTA}}; pointer-events: {{listPE}}">
-<div style="margin: auto; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: {{rowGap}}px">
+<div style="margin: auto; display: flex; flex-direction: column; align-items: stretch; text-align: left; gap: {{rowGap}}px">
 <sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
 <div style="opacity: {{r.fo}}; transform: translateY({{r.fy}}px); transition: {{r.tr}}">
 <a href="#film" class="hd" tabindex="{{r.ti}}" onClick="{{r.open}}" onMouseEnter="{{r.enter}}" onMouseLeave="{{r.leave}}" style="display: block; padding: 7px 0; opacity: {{r.opacity}}; transition: opacity .25s; cursor: inherit">
@@ -233,15 +233,19 @@ a:hover{color:#F5F5F5}
 </div>
 </div>
 
-<!-- FILM: near-fullscreen YouTube player, background dimmed -->
-<div style="position: absolute; inset: 0; z-index: 796; background: rgba(3,6,10,.9); opacity: {{filmO}}; pointer-events: {{filmPE}}; transition: opacity .5s ease; overflow-y: auto; display: flex; flex-direction: column; align-items: center; padding: 96px 0 56px; box-sizing: border-box" onClick="{{closeFilm}}">
+<!-- FILM: near-fullscreen YouTube player, background dimmed. All films first, the credits under the last one. -->
+<div id="vt-film" style="position: absolute; inset: 0; z-index: 796; background: rgba(3,6,10,.9); opacity: {{filmO}}; pointer-events: {{filmPE}}; transition: opacity .5s ease; overflow-y: auto; display: flex; flex-direction: column; align-items: center; padding: 96px 0 56px; box-sizing: border-box" onClick="{{closeFilm}}">
+<div style="position: fixed; top: 24px; right: 24px; z-index: 5; display: {{closeTopD}}">
+<a href="#close" class="hd" onClick="{{closeFilm}}" style="display: block; font-size: 12px; line-height: 16px; color: #F5F5F5; text-shadow: 0 0 6px rgba(0,0,0,.9); cursor: inherit">Close</a>
+</div>
 <div style="margin: auto 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
-<div style="display: flex; flex-direction: column; align-items: center">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 28px">
 <sc-for list="{{films}}" as="f" hint-placeholder-count="0">
-<iframe src="{{f.src}}" title="Film" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen onClick="{{stop}}" style="display: block; width: {{f.w}}px; height: {{f.h}}px; border: 0; background: #000"></iframe>
+<iframe src="{{f.src}}" title="Film" loading="{{f.load}}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen onClick="{{stop}}" style="display: block; width: {{f.w}}px; height: {{f.h}}px; border: 0; background: #000"></iframe>
 </sc-for>
+</div>
 <div style="width: {{filmW}}px" onClick="{{stop}}">
-<div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; font-size: 12px; line-height: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; line-height: 16px">
 <span><span style="color: #F5F5F5">{{filmTitle}}</span><span style="color: #8791A1">&nbsp; {{filmSub}}</span></span>
 <span style="display: flex; gap: 18px"><a href="{{filmYt}}" target="_blank" rel="noopener" class="hd" style="color: #8791A1; cursor: inherit">YouTube</a><a href="#close" class="hd" onClick="{{closeFilm}}" style="color: #F5F5F5; cursor: inherit">Close</a></span>
 </div>
@@ -251,10 +255,6 @@ a:hover{color:#F5F5F5}
 </sc-for>
 </div>
 </div>
-</div>
-<sc-for list="{{moreFilms}}" as="m" hint-placeholder-count="0">
-<iframe src="{{m.src}}" title="Film" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen onClick="{{stop}}" style="display: block; width: {{m.w}}px; height: {{m.h}}px; border: 0; background: #000"></iframe>
-</sc-for>
 </div>
 </div>
 
@@ -648,13 +648,15 @@ class Component extends DCLogic {
     const dtS = Math.max((now - this.lt) / 1000, 0.008);
     const ry = ((x - this.lx) / k) * 0.006;
     this.yaw += ry;
+    this.dist = (this.dist || 0) + Math.abs(x - this.lx) + Math.abs(y - this.ly);
     const cap = (v) => Math.max(-8, Math.min(8, v));
     this.vy = cap(0.6 * this.vy + 0.4 * (ry / dtS));
     this.lx = x; this.ly = y; this.lt = now;
   }
   openFilm(e, d) {
     if (e && e.preventDefault) e.preventDefault();
-    if (d.video) { this.prevStop(); this.setState({ film: d.id, fi: 0, hot: null }); }
+    if ((this.dist || 0) > 10) { this.dist = 0; return; }
+    if (d.video) { this.prevStop(); this.setState({ film: d.id, fi: 0, hot: null }); setTimeout(() => { const o = document.getElementById('vt-film'); if (o) o.scrollTop = 0; }, 0); }
   }
   prevPlay(id) {
     try {
@@ -668,8 +670,9 @@ class Component extends DCLogic {
   }
   closeFilm() { if (this.state.film !== null) this.setState({ film: null }); }
   startDrag(target, x, y) {
+    this.dist = 0;
     if (this.state.view === 'about' || this.state.view === 'contact' || this.state.film !== null) return;
-    if (target && target.closest && target.closest('a, button')) return;
+    if (target && target.closest && target.closest('header, button, #list')) return;
     this.drag = true; this.lx = x; this.ly = y; this.lt = performance.now();
     this.vy = 0; this.vp = 0;
     this.yaw += this.introVal || 0; this.introVal = 0; this.introOn = false;
@@ -687,17 +690,17 @@ class Component extends DCLogic {
       { id: 1, title: 'Lootbox', client: 'Klarna, Gymgrossisten', agency: '', p: [-0.72, -0.1, 0.2], year: '2024', yt: ['JZb7riTELYE'], prev: 'assets/klarna-lootbox.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, VFX, Grade, Motion' },
       { id: 2, title: 'Länge Leve Tekniken', client: 'Elgiganten', agency: '', p: [-0.3, -0.55, -0.5], year: '2025', yt: ['-sKX6KPfHPQ', 'nbxuADVK-TE', 'uI2jI-xwuQg'], prev: 'assets/elgiganten.mp4', cr: [['Agency', 'Leo'], ['Production', 'NewNew'], ['Director', 'Filip Tellander']], mine: 'Online, VFX' },
       { id: 3, title: 'Dungeons II Release Trailer', client: 'Minecraft', agency: '', p: [0.15, 0.1, 0.6], year: '2026', yt: ['nHW7oH_kZd4'], prev: 'assets/minecraft.mp4', cr: [['Agency', 'Mojang'], ['Production', 'Rabbits Foot'], ['Art director', 'Johan Aronsson'], ['Producer', 'Sara Sundgren']], mine: 'Offline, Online, Sound' },
-      { id: 5, title: 'Kånken', client: 'Fjällräven', agency: '', p: [-0.45, 0.5, -0.3], year: '2025', yt: ['38ttgG66i4c'], prev: 'assets/fjallraven.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
+      { id: 5, title: 'Kånken 2025', client: 'Fjällräven', agency: '', p: [-0.45, 0.5, -0.3], year: '2025', yt: ['38ttgG66i4c'], prev: 'assets/fjallraven.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
       { id: 6, title: 'Home Of Safety', client: 'Sektor Alarm', agency: '', p: [0.0, 0.62, -0.62], year: '2022', yt: ['9eS1Uaz68aY'], prev: 'assets/sektor-alarm.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['DoP', 'Karl-Fredrik von Hausswolff']], mine: 'Online, Motion' },
       { id: 7, title: 'Kundägt Betyder Återbäring', client: 'Länsförsäkringar', agency: '', p: [0.5, 0.45, 0.3], year: '2025', yt: ['bwyj8eokqR8', 'rQyUh5lrqcQ', 'MA_BNJal84U'], prev: 'assets/lansforsakringar.mp4', cr: [['Agency', 'Byn'], ['Production', 'Lavette'], ['Project manager', 'Maria Kufver'], ['', 'Tobias Skullman'], ['', 'Fanny Johannesson']], mine: 'Online' },
       { id: 8, title: 'Sweet Lovin', client: '7-Eleven', agency: '', p: [0.85, 0.1, -0.5], year: '2021', yt: ['rS7o92cYLCA', 'jKDZftK-kTo'], prev: 'assets/7-eleven.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['Creative director', 'Joakim Khoury'], ['Art director', 'Andreas Karlsson'], ['Copywriter', 'Noah Bramme']], mine: 'Offline, Online' },
-      { id: 9, title: 'Lunar + SAS', client: 'SAS, Lunar', agency: '', p: [-0.9, 0.35, 0.0], year: '2024', yt: ['xmtGscw4ByE'], prev: 'assets/sas.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
+      { id: 9, title: 'Travel Rewards', client: 'SAS, Lunar', agency: '', p: [-0.9, 0.35, 0.0], year: '2024', yt: ['xmtGscw4ByE'], prev: 'assets/sas.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
       { id: 10, title: 'Solen', client: 'Yukimi', agency: '', p: [0.3, -0.7, 0.4], year: '2026', yt: ['YnM18sw5BnI'], prev: 'assets/yukimi.mp4', cr: [['Director & choreographer', 'Mona Namér'], ['Post', 'Tint Post']], mine: 'Online, VFX' },
       { id: 11, title: 'Babygirl', client: 'Linnea Awad', agency: '', p: [-0.1, 0.0, -0.85], year: '2026', yt: ['8AdfOUme13s'], prev: 'assets/babygirl.mp4', cr: [['Production', 'B-Reel Films'], ['Director', 'Michael Sjösten'], ['Post', 'Company 3']], mine: 'Online, VFX' },
       { id: 12, title: 'Obsession', client: 'Juli Capelius', agency: '', p: [0.78, -0.42, 0.1], year: '2024', yt: ['k4GlSZeGT-A'], prev: 'assets/juli-capelius.mp4', cr: [['Director & producer', 'Robin Smed']], mine: 'Grade' }
     ];
     data.forEach(d => { d.video = d.yt.length > 0; });
-    data.forEach(d => { d.at = d.agency ? ' \u00b7 ' + d.agency : ''; });
+    data.forEach(d => { d.at = d.agency ? ', ' + d.agency : ''; });
     const pairs = [[1, 2], [2, 3], [1, 5], [5, 6], [6, 7], [7, 8], [3, 7], [1, 9], [9, 5], [10, 3], [10, 2], [11, 6], [12, 10], [12, 8]];
 
     const W = s.w || 1440, HH = s.h || 900;
@@ -712,10 +715,13 @@ class Component extends DCLogic {
     const lw = Math.max.apply(null, data.map(d => Math.max(d.title.length * 7.8, (d.client + d.at).length * 6.6)));
     const labelW = narrow ? 150 : Math.ceil(lw + 34), edge = narrow ? 14 : 24;
     const xl = narrow ? edge + 6 : edge, xr = narrow ? W - edge - 36 : W - edge - labelW;
-    const CX = narrow ? W / 2 - 8 : W / 2 - 20, CY = stageH / 2;
+    const CX = narrow ? W / 2 - 8 : W / 2 - 20;
+    // portrait: the cloud is 5% taller upward and 10% downward (the window is [yTop, yBot] inside the stage)
+    const yTop = narrow ? 22 - 0.05 * stageH : 0, yBot = narrow ? stageH - 22 + 0.10 * stageH : 0;
+    const CY = narrow ? (yTop + yBot) / 2 : stageH / 2;
     // desktop: the cloud grows with the width of the page; labels are kept on screen per node (below), not by shrinking the whole system
     const SX = narrow ? Math.min((xr - CX) / 1.07, (CX - xl) / 1.07) : Math.min(0.42 * W, 1100, (CX - xl) / 1.07);
-    const ymul = narrow ? 1.5 : 1;
+    const ymul = narrow ? 1.5 * 1.15 : 1;
     const SY = (narrow ? stageH * 0.4 : stageH * 0.386) * ymul;
     const calcSky = (ang, pit, only) => {
     const th = ang, tilt = 0.28 + pit;
@@ -748,7 +754,7 @@ class Component extends DCLogic {
       if (narrow) {
         // stay inside the screen: never above the header, never past the left edge or the bottom
         if (q.x < 30 + 40) q.x = 70 - 40 * Math.tanh((70 - q.x) / 40);
-        const hr = Math.max(60, Math.min(CY - (TOPN + 34 - 100), HH - 100 - 100 - CY));
+        const hr = Math.max(60, (yBot - yTop) / 2);
         q.y = CY + hr * Math.tanh((q.y - CY) / hr);
       }
       pr[d.id] = q;
@@ -918,13 +924,13 @@ class Component extends DCLogic {
     const ytsrc = (id, auto) => 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&playsinline=1&modestbranding=1' + (auto ? '&autoplay=1' : '');
     const fh = Math.round(pw * 9 / 16);
     // first film plays at once; any further films of the project sit under it, in order
-    const films = fd ? [{ src: ytsrc(fd.yt[0], true), w: pw, h: fh }] : [];
-    const moreFilms = fd ? fd.yt.slice(1).map(y => ({ src: ytsrc(y, false), w: pw, h: fh })) : [];
-    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: 'Claudio Diez', v: fd.mine.split(', ').join('  \u00b7  ') }]) : [];
+    const films = fd ? fd.yt.map((y, i) => ({ src: ytsrc(y, i === 0), w: pw, h: fh, load: i === 0 ? 'eager' : 'lazy' })) : [];
+    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: 'Claudio Diez', v: fd.mine }]) : [];
     const previews = narrow ? [] : data.filter(d => d.prev).map(d => ({ i: d.id, src: d.prev, o: s.hot === d.id ? 1 : 0 }));
     const on = this.props.wolfCursor !== false;
     return {
-      nodes, lines, fillers, dust, rows, wolves, win, films, moreFilms, filmCells, previews,
+      nodes, lines, fillers, dust, rows, wolves, win, films, filmCells, previews,
+      closeTopD: fd && fd.yt.length > 1 ? 'block' : 'none',
       vtView: fd ? 'film' : s.view,
       filmO: fd ? 1 : 0, filmPE: fd ? 'auto' : 'none', filmW: pw,
       filmTitle: fd ? fd.title : '', filmSub: fd ? fd.client + fd.at : '', filmYt: fd ? 'https://youtu.be/' + fd.yt[0] : '#',
@@ -942,7 +948,7 @@ class Component extends DCLogic {
       phAL: phA, phCL: phA,
       alvaO: about && who === 'alva' ? 1 : 0, claudioO: about && who === 'claudio' ? 1 : 0,
       alvaSc: about && who === 'alva' ? 'translateX(0%) scale(1)' : 'translateX(34%) scale(0.8)', claudioSc: about && who === 'claudio' ? 'translateX(0%) scale(1)' : 'translateX(-34%) scale(0.8)',
-      alvaPE: who === 'alva' ? 'auto' : 'none', claudioPE: who === 'claudio' ? 'auto' : 'none',
+      alvaPE: about && who === 'alva' ? 'auto' : 'none', claudioPE: about && who === 'claudio' ? 'auto' : 'none',
       alvaC: who === 'alva' ? '#F5F5F5' : '#8791A1', claudioC: who === 'claudio' ? '#F5F5F5' : '#8791A1',
       pickAlva: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ who: 'alva' }); },
       pickClaudio: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ who: 'claudio' }); },
