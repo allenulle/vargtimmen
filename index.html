@@ -705,7 +705,7 @@ class Component extends DCLogic {
       { id: 8, title: 'Sweet Lovin', client: '7-Eleven', agency: '', p: [0.85, 0.1, -0.5], year: '2021', yt: ['rS7o92cYLCA', 'jKDZftK-kTo'], prev: 'assets/7-eleven.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['Creative director', 'Joakim Khoury'], ['Art director', 'Andreas Karlsson'], ['Copywriter', 'Noah Bramme']], mine: 'Offline, Online' },
       { id: 9, title: 'Travel Rewards', client: 'SAS, Lunar', agency: '', p: [-0.9, 0.35, 0.0], year: '2024', yt: ['xmtGscw4ByE'], prev: 'assets/sas.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
       { id: 10, title: 'Solen', client: 'Yukimi', agency: '', p: [0.3, -0.7, 0.4], year: '2026', yt: ['YnM18sw5BnI'], prev: 'assets/yukimi.mp4', cr: [['Director & choreographer', 'Mona Namér'], ['Post', 'Tint Post']], mine: 'Online, VFX' },
-      { id: 11, title: 'Babygirl', client: 'Linnea Awad', agency: '', p: [-0.1, 0.0, -0.85], year: '2026', yt: ['8AdfOUme13s'], prev: 'assets/babygirl.mp4', cr: [['Production', 'B-Reel Films'], ['Director', 'Michael Sjösten'], ['Post', 'Company 3']], mine: 'Online, VFX' },
+      { id: 11, title: 'Babygirl', client: 'Linnea Awad', agency: '', p: [-0.1, 0.0, -0.85], year: '2026', yt: ['8AdfOUme13s'], prev: 'assets/babygirl.mp4', cr: [['Production', 'B-Reel Films'], ['Director', 'Michael Sjösten'], ['Post', 'Company 3']], mine: 'Online, VFX', sfx: 'SFX' },
       { id: 12, title: 'Obsession', client: 'Juli Capelius', agency: '', p: [0.78, -0.42, 0.1], year: '2024', yt: ['k4GlSZeGT-A'], prev: 'assets/juli-capelius.mp4', cr: [['Director & producer', 'Robin Smed']], mine: 'Grade' }
     ];
     data.forEach(d => { d.video = d.yt.length > 0; });
@@ -934,7 +934,7 @@ class Component extends DCLogic {
     const fh = Math.round(pw * 9 / 16);
     // first film plays at once; any further films of the project sit under it, in order
     const films = fd ? fd.yt.map((y, i) => ({ src: ytsrc(y, i === 0), w: pw, h: fh, load: i === 0 ? 'eager' : 'lazy' })) : [];
-    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: 'Claudio Diez', v: fd.mine }]) : [];
+    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: 'Claudio Diez', v: fd.mine }, ...(fd.sfx ? [{ l: 'Alva Widing', v: fd.sfx }] : [])]) : [];
     const previews = narrow ? [] : data.filter(d => d.prev).map(d => ({ i: d.id, src: d.prev, o: s.hot === d.id ? 1 : 0 }));
     const on = this.props.wolfCursor !== false;
     return {
