@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Vargtimmen</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <meta name="description" content="Vargtimmen is a creative duo in Stockholm working across online, motion, music and social content.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#060A10">
@@ -21,6 +24,9 @@
 body{margin:0;background:#060A10}
 a{color:#F5F5F5;text-decoration:none}
 a:hover{color:#F5F5F5}
+/* only the wolf is the pointer: no system hand over links; the wolf leans in a little over anything clickable */
+#vt-b-root *{cursor:inherit !important}
+#vt-b-root:has(a:hover,button:hover) #vt-cur img{transform:rotate(19deg) scale(1.15) !important}
 @keyframes boil{0%{filter:url(#vtw1)}34%{filter:url(#vtw2)}67%{filter:url(#vtw3)}100%{filter:url(#vtw1)}}
 .hd:hover,a:hover .hd{animation:boil .42s steps(1) infinite}
 @media (prefers-reduced-motion:reduce){.hd:hover,a:hover .hd{animation:none;filter:url(#vtw1)}}
@@ -259,8 +265,8 @@ a:hover{color:#F5F5F5}
 </div>
 
 <!-- hover preview -->
-<div id="vt-prev" aria-hidden="true" style="position: absolute; left: 0; top: 0; transform: translate({{previewX}}px,{{previewY}}px); will-change: transform; width: 240px; opacity: {{previewOpacity}}; transition: opacity .2s; pointer-events: none; z-index: 797">
-<div style="position: relative; height: 135px; background: linear-gradient(135deg, #131B27 0%, #1b2636 60%, #131B27 100%)">
+<div id="vt-prev" aria-hidden="true" style="position: absolute; left: 0; top: 0; transform: translate({{previewX}}px,{{previewY}}px); will-change: transform; width: 276px; opacity: {{previewOpacity}}; transition: opacity .2s; pointer-events: none; z-index: 797">
+<div style="position: relative; height: 155px; background: linear-gradient(135deg, #131B27 0%, #1b2636 60%, #131B27 100%)">
 <sc-for list="{{previews}}" as="p" hint-placeholder-count="0">
 <video data-pv="{{p.i}}" src="{{p.src}}" muted loop playsinline preload="auto" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{p.o}}"></video>
 </sc-for>
@@ -662,7 +668,7 @@ class Component extends DCLogic {
     try {
       this.prevStop();
       const v = document.querySelector('#vt-prev [data-pv="' + id + '"]');
-      if (v) { v.muted = true; v.currentTime = 0; const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+      if (v) { v.muted = true; v.loop = true; v.currentTime = 0; const p = v.play(); if (p && p.catch) p.catch(() => {}); }
     } catch (e) {}
   }
   prevStop() {
@@ -692,7 +698,7 @@ class Component extends DCLogic {
       { id: 3, title: 'Dungeons II Release Trailer', client: 'Minecraft', agency: '', p: [0.15, 0.1, 0.6], year: '2026', yt: ['nHW7oH_kZd4'], prev: 'assets/minecraft.mp4', cr: [['Agency', 'Mojang'], ['Production', 'Rabbits Foot'], ['Art director', 'Johan Aronsson'], ['Producer', 'Sara Sundgren']], mine: 'Offline, Online, Sound' },
       { id: 5, title: 'Kånken 2025', client: 'Fjällräven', agency: '', p: [-0.45, 0.5, -0.3], year: '2025', yt: ['38ttgG66i4c'], prev: 'assets/fjallraven.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
       { id: 6, title: 'Home Of Safety', client: 'Sektor Alarm', agency: '', p: [0.0, 0.62, -0.62], year: '2022', yt: ['9eS1Uaz68aY'], prev: 'assets/sektor-alarm.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['DoP', 'Karl-Fredrik von Hausswolff']], mine: 'Online, Motion' },
-      { id: 7, title: 'Kundägt Betyder Återbäring', client: 'Länsförsäkringar', agency: '', p: [0.5, 0.45, 0.3], year: '2025', yt: ['bwyj8eokqR8', 'rQyUh5lrqcQ', 'MA_BNJal84U'], prev: 'assets/lansforsakringar.mp4', cr: [['Agency', 'Byn'], ['Production', 'Lavette'], ['Project manager', 'Maria Kufver'], ['', 'Tobias Skullman'], ['', 'Fanny Johannesson']], mine: 'Online' },
+      { id: 7, title: 'Kundägt Betyder Återbäring', client: 'Länsförsäkringar', agency: '', p: [0.5, 0.45, 0.3], year: '2025', yt: ['bwyj8eokqR8', 'rQyUh5lrqcQ', 'MA_BNJal84U'], prev: 'assets/lansforsakringar.mp4', cr: [['Agency', 'Byn'], ['Production', 'Lavette'], ['Project manager', 'Maria Kufver'], ['Production manager', 'Fanny Johannesson']], mine: 'Online' },
       { id: 8, title: 'Sweet Lovin', client: '7-Eleven', agency: '', p: [0.85, 0.1, -0.5], year: '2021', yt: ['rS7o92cYLCA', 'jKDZftK-kTo'], prev: 'assets/7-eleven.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['Creative director', 'Joakim Khoury'], ['Art director', 'Andreas Karlsson'], ['Copywriter', 'Noah Bramme']], mine: 'Offline, Online' },
       { id: 9, title: 'Travel Rewards', client: 'SAS, Lunar', agency: '', p: [-0.9, 0.35, 0.0], year: '2024', yt: ['xmtGscw4ByE'], prev: 'assets/sas.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
       { id: 10, title: 'Solen', client: 'Yukimi', agency: '', p: [0.3, -0.7, 0.4], year: '2026', yt: ['YnM18sw5BnI'], prev: 'assets/yukimi.mp4', cr: [['Director & choreographer', 'Mona Namér'], ['Post', 'Tint Post']], mine: 'Online, VFX' },
