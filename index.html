@@ -2,31 +2,46 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Vargtimmen</title>
+<title>Vargtimmen | Creative duo for film &amp; music</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
-<meta name="description" content="Vargtimmen is a creative duo in Stockholm working across online, motion, music and social content.">
+<meta name="description" content="Vargtimmen is a creative duo in Stockholm and Norrköping, Alva Widing and Claudio Diez, making film, motion, music and social content for brands.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#060A10">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Vargtimmen">
-<meta property="og:description" content="A creative duo in Stockholm working across online, motion, music and social content.">
+<meta property="og:title" content="Vargtimmen | Creative duo for film &amp; music">
+<meta property="og:site_name" content="Vargtimmen">
+<meta property="og:url" content="https://vargtimmen.nu/">
+<meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://vargtimmen.nu/assets/og-image.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vargtimmen logo: two wolves looking out of an open window at night">
+<meta property="og:description" content="A creative duo in Stockholm and Norrköping making film, motion, music and social content for brands.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vargtimmen | Creative duo for film &amp; music">
+<meta name="twitter:description" content="A creative duo in Stockholm and Norrköping making film, motion, music and social content for brands.">
+<meta name="twitter:image" content="https://vargtimmen.nu/assets/og-image.png">
+<meta name="twitter:image:alt" content="Vargtimmen logo: two wolves looking out of an open window at night">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vargtimmen.nu/#org","name":"Vargtimmen","legalName":"Vargtimmen AB","url":"https://vargtimmen.nu/","logo":"https://vargtimmen.nu/assets/favicon.png","image":"https://vargtimmen.nu/assets/og-image.png","email":"hej@vargtimmen.nu","description":"A creative duo in Stockholm and Norrköping working across film, online, motion, music and social content.","address":{"@type":"PostalAddress","addressLocality":"Stockholm","addressCountry":"SE"},"areaServed":[{"@type":"City","name":"Stockholm"},{"@type":"City","name":"Norrköping"}],"founder":[{"@id":"https://vargtimmen.nu/#alva"},{"@id":"https://vargtimmen.nu/#claudio"}],"alternateName":"Vargtimmen AB","knowsLanguage":["en","sv"],"sameAs":["https://www.instagram.com/vargtimmen.nu/"],"telephone":"+46736458592"},{"@type":"WebSite","@id":"https://vargtimmen.nu/#site","url":"https://vargtimmen.nu/","name":"Vargtimmen","inLanguage":"en","publisher":{"@id":"https://vargtimmen.nu/#org"}},{"@type":"Person","@id":"https://vargtimmen.nu/#alva","name":"Alva Widing","worksFor":{"@id":"https://vargtimmen.nu/#org"},"sameAs":["https://www.instagram.com/alva.widing/","https://www.linkedin.com/in/alva-widing-b7b3591b1/","https://open.spotify.com/artist/7o7wkEPuQbsK26NuMRKIqt"],"telephone":"+46707402314","jobTitle":"Music producer"},{"@type":"Person","@id":"https://vargtimmen.nu/#claudio","name":"Claudio Diez","worksFor":{"@id":"https://vargtimmen.nu/#org"},"sameAs":["https://www.instagram.com/madebydiez/","https://www.linkedin.com/in/claudio-diez-733010188/","https://www.imdb.com/name/nm10989800/"],"telephone":"+46736458592","jobTitle":"Online artist and art director"}]}</script>
+<link rel="canonical" href="https://vargtimmen.nu/">
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&amp;display=swap">
+<link rel="preload" as="font" type="font/woff" href="assets/HankenGrotesk-Regular.woff" crossorigin>
 <style>
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:400;font-display:swap;src:url(assets/HankenGrotesk-Regular.woff) format("woff")}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:500;font-display:swap;src:url(assets/HankenGrotesk-Medium.woff) format("woff")}
 body{margin:0;background:#060A10}
 a{color:#F5F5F5;text-decoration:none}
 a:hover{color:#F5F5F5}
 /* only the wolf is the pointer: no system hand over links; the wolf leans in a little over anything clickable */
 #vt-b-root *{cursor:inherit !important}
+#vt-b-root a,#vt-b-root img,#vt-b-root svg{-webkit-user-drag:none;user-drag:none}
 #vt-b-root:has(a:hover,button:hover) #vt-cur img{transform:rotate(19deg) scale(1.15) !important}
 @keyframes boil{0%{filter:url(#vtw1)}34%{filter:url(#vtw2)}67%{filter:url(#vtw3)}100%{filter:url(#vtw1)}}
 .hd:hover,a:hover .hd{animation:boil .42s steps(1) infinite}
@@ -81,7 +96,7 @@ a:hover{color:#F5F5F5}
 </div>
 
 <header style="position: absolute; left: {{padX}}px; right: {{padX}}px; top: {{padTop}}px; z-index: 795; display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 0.02em">
-<a href="#top" class="hd" onClick="{{home}}" onMouseEnter="{{logoIn}}" onMouseLeave="{{logoOut}}" aria-label="Vargtimmen, back to start" style="display: block; cursor: inherit">
+<a href="#top" draggable="false" class="hd" onClick="{{home}}" onMouseEnter="{{logoIn}}" onMouseLeave="{{logoOut}}" aria-label="Vargtimmen, back to start" style="display: block; cursor: inherit">
 <span style="position: relative; display: block; width: {{logoW}}px; height: {{logoH}}px">
 <span aria-hidden="true" style="position: absolute; left: 7%; top: 24%; width: 44%; height: 50%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,240,205,.8), rgba(255,240,205,0)); filter: blur(7px); opacity: {{logoGlow}}; transition: opacity .35s"></span>
 <img src="{{logoSrc}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
@@ -113,12 +128,12 @@ a:hover{color:#F5F5F5}
 </sc-for>
 
 <sc-for list="{{nodes}}" as="n" hint-placeholder-count="6">
-<a href="#film" data-sn="{{n.i}}" tabindex="{{n.ti}}" onClick="{{n.open}}" onMouseEnter="{{n.enter}}" onMouseLeave="{{n.leave}}" aria-label="{{n.title}}, {{n.client}}" style="will-change: transform; pointer-events: {{n.pe}}; position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; transform: translate({{n.x}}px,{{n.y}}px); z-index: {{n.z}}; display: block; cursor: inherit">
+<a href="#film" draggable="false" data-sn="{{n.i}}" tabindex="{{n.ti}}" onClick="{{n.open}}" onMouseEnter="{{n.enter}}" onMouseLeave="{{n.leave}}" aria-label="{{n.title}}, {{n.client}}" style="will-change: transform; pointer-events: {{n.pe}}; position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; transform: translate({{n.x}}px,{{n.y}}px); z-index: {{n.z}}; display: block; cursor: inherit">
 <span data-sc="{{n.i}}" style="will-change: transform; position: absolute; left: 50%; top: 50%; width: {{n.s}}px; height: {{n.s}}px; margin: -{{n.h}}px 0 0 -{{n.h}}px; transform: scale({{n.k}}); opacity: {{n.o}}">
 <span class="tws" style="display: block; width: 100%; height: 100%; border-radius: 50%; background: #fff; box-shadow: {{n.shadow}}; animation: {{n.anim}} {{n.dur}}s ease-in-out {{n.delay}}s infinite"></span>
 </span>
-<span class="hd" data-sl="{{n.i}}" style="pointer-events: {{n.lpe}}; position: absolute; left: {{n.offs}}px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 1px; white-space: nowrap; opacity: {{n.labelO}}; transition: opacity .5s ease">
-<span style="font-size: 14px; line-height: 20px; color: #F5F5F5">{{n.title}}</span>
+<span class="hd" data-sl="{{n.i}}" style="pointer-events: {{n.lpe}}; position: absolute; left: {{n.lx}}px; top: 50%; transform: {{n.ltx}}; padding: {{n.lpad}}; margin: {{n.lmar}}; box-sizing: content-box; display: flex; flex-direction: column; align-items: {{n.lai}}; text-align: {{n.lta}}; gap: 1px; white-space: nowrap; opacity: {{n.labelO}}; transition: opacity .5s ease">
+<span style="font-size: 14px; line-height: 20px; color: #F5F5F5; white-space: pre">{{n.tl}}</span>
 <span style="font-size: 12px; line-height: 16px; letter-spacing: 0.02em; color: #8791A1; white-space: {{n.ws}}; max-width: {{n.lmax}}">{{n.client}}<span style="opacity: .6">{{n.at}}</span></span>
 </span>
 </a>
@@ -130,7 +145,7 @@ a:hover{color:#F5F5F5}
 <div style="margin: auto; display: flex; flex-direction: column; align-items: stretch; text-align: left; gap: {{rowGap}}px">
 <sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
 <div style="opacity: {{r.fo}}; transform: translateY({{r.fy}}px); transition: {{r.tr}}">
-<a href="#film" class="hd" tabindex="{{r.ti}}" onClick="{{r.open}}" onMouseEnter="{{r.enter}}" onMouseLeave="{{r.leave}}" style="display: block; padding: 7px 0; opacity: {{r.opacity}}; transition: opacity .25s; cursor: inherit">
+<a href="#film" draggable="false" class="hd" tabindex="{{r.ti}}" onClick="{{r.open}}" onMouseEnter="{{r.enter}}" onMouseLeave="{{r.leave}}" style="display: block; padding: 7px 0; opacity: {{r.opacity}}; transition: opacity .25s; cursor: inherit">
 <span style="display: block; font-size: 14px; line-height: 20px; color: {{r.nameColor}}">{{r.title}}</span>
 <span style="display: block; font-size: 12px; line-height: 16px; letter-spacing: 0.02em; color: #8791A1">{{r.client}}<span style="opacity: .6">{{r.at}}</span></span>
 </a>
@@ -170,10 +185,10 @@ a:hover{color:#F5F5F5}
 <div style="display: grid">
 <div style="grid-area: 1 / 1; opacity: {{alvaO}}; transition: opacity .5s ease; pointer-events: {{alvaPE}}">
 <div style="display: {{phInD}}">
-<div style="width: 72%; margin: 18px 0 30px">
+<div style="width: 72%; margin: 18px auto 30px">
 <div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{alvaSc}}; opacity: {{alvaO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
-<img class="ss" src="assets/alva-1.jpg" alt="" decoding="async" style="animation-delay: 0s; object-position: 27% 50%">
-<img class="ss" src="assets/alva-2.jpg" alt="" decoding="async" style="animation-delay: 4s">
+<img class="ss" src="assets/alva-1.webp" alt="" decoding="async" style="animation-delay: 0s; object-position: 27% 50%">
+<img class="ss" src="assets/alva-2.webp" alt="" decoding="async" style="animation-delay: 4s">
 <img class="ss" src="assets/alva-3.webp" alt="" decoding="async" style="animation-delay: 8s; object-position: 18% 50%">
 </div>
 </div>
@@ -186,7 +201,7 @@ a:hover{color:#F5F5F5}
 </div>
 <div style="grid-area: 1 / 1; opacity: {{claudioO}}; transition: opacity .5s ease; pointer-events: {{claudioPE}}">
 <div style="display: {{phInD}}">
-<div style="width: 72%; margin: 18px 0 30px">
+<div style="width: 72%; margin: 18px auto 30px">
 <div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{claudioSc}}; opacity: {{claudioO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
 <img class="ss" src="assets/claudio-1.webp" alt="" decoding="async" style="animation-delay: 0s">
 <img class="ss" src="assets/claudio-2.webp" alt="" decoding="async" style="animation-delay: 4s">
@@ -207,8 +222,8 @@ a:hover{color:#F5F5F5}
 <div style="position: absolute; left: {{phAL}}px; top: {{phTop}}px; width: {{phW}}px; display: {{phSideD}}; z-index: 30; pointer-events: none">
 <div>
 <div class="ph" style="position: relative; width: 100%; aspect-ratio: 4/5; z-index: 1; transform: rotate(0deg) {{alvaSc}}; opacity: {{alvaO}}; transition: opacity {{phOd}} ease-out {{phD1}}, transform {{phTd}} cubic-bezier(0.16,1,0.3,1) {{phD1}}">
-<img class="ss" src="assets/alva-1.jpg" alt="" decoding="async" style="animation-delay: 0s; object-position: 27% 50%">
-<img class="ss" src="assets/alva-2.jpg" alt="" decoding="async" style="animation-delay: 4s">
+<img class="ss" src="assets/alva-1.webp" alt="" decoding="async" style="animation-delay: 0s; object-position: 27% 50%">
+<img class="ss" src="assets/alva-2.webp" alt="" decoding="async" style="animation-delay: 4s">
 <img class="ss" src="assets/alva-3.webp" alt="" decoding="async" style="animation-delay: 8s; object-position: 18% 50%">
 </div>
 </div>
@@ -224,21 +239,24 @@ a:hover{color:#F5F5F5}
 </div>
 
 <!-- CONTACT: plain text, no symbols -->
-<div style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 30; display: flex; flex-direction: {{cFlow}}; gap: {{cGap}}px; align-items: flex-start; white-space: nowrap; font-size: 13px; line-height: 22px; opacity: {{contactO}}; transition: {{contactTr}}; pointer-events: {{contactPE}}">
-<div style="display: flex; flex-direction: column"><span style="color: #8791A1">Vargtimmen</span>
+<div style="position: absolute; left: 50%; top: calc(50% - 18px); transform: translate(-50%, -50%); z-index: 30; display: flex; flex-direction: column; align-items: center; gap: 30px; opacity: {{contactO}}; transition: {{contactTr}}; pointer-events: {{contactPE}}">
+<video class="vt-head" muted loop playsinline preload="none" aria-hidden="true" style="display: block; width: min(34vh, 300px); aspect-ratio: 1 / 1; pointer-events: none"></video>
+<div style="display: flex; flex-direction: {{cFlow}}; gap: {{cGap}}px; align-items: flex-start; white-space: nowrap; font-size: 13px; line-height: 22px">
 <div><a href="mailto:hej@vargtimmen.nu" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">hej@vargtimmen.nu</a></div>
-<div><a href="https://www.instagram.com/vargtimmen.nu" target="_blank" rel="noopener" class="hd">Instagram</a></div></div>
 <div style="display: flex; flex-direction: column">
 <span style="color: #8791A1">Claudio</span>
+<a href="tel:+46736458592" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">+46 73 645 85 92</a>
 <a href="https://www.instagram.com/madebydiez/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">Instagram</a>
 <a href="https://www.imdb.com/name/nm10989800/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">IMDB</a>
 <a href="https://www.linkedin.com/in/claudio-diez-733010188/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">LinkedIn</a>
 </div>
 <div style="display: flex; flex-direction: column">
 <span style="color: #8791A1">Alva</span>
+<a href="tel:+46707402314" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">+46 70 740 23 14</a>
 <a href="https://www.instagram.com/alva.widing/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">Instagram</a>
 <a href="https://open.spotify.com/artist/7o7wkEPuQbsK26NuMRKIqt?si=Mxtfpb6iQFqBNtbknj-uOw" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">Spotify</a>
 <a href="https://www.linkedin.com/in/alva-widing-b7b3591b1/" target="_blank" rel="noopener" class="hd" tabindex="{{contactTi}}" style="color: #F5F5F5; cursor: inherit">LinkedIn</a>
+</div>
 </div>
 </div>
 
@@ -271,7 +289,7 @@ a:hover{color:#F5F5F5}
 <div id="vt-prev" aria-hidden="true" style="position: absolute; left: 0; top: 0; transform: translate({{previewX}}px,{{previewY}}px); will-change: transform; width: 276px; opacity: {{previewOpacity}}; transition: opacity .2s; pointer-events: none; z-index: 797">
 <div style="position: relative; height: 155px; background: linear-gradient(135deg, #131B27 0%, #1b2636 60%, #131B27 100%)">
 <sc-for list="{{previews}}" as="p" hint-placeholder-count="0">
-<video data-pv="{{p.i}}" src="{{p.src}}" muted loop playsinline preload="auto" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{p.o}}"></video>
+<video data-pv="{{p.i}}" src="{{p.src}}" muted loop playsinline preload="none" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{p.o}}"></video>
 </sc-for>
 </div>
 </div>
@@ -286,13 +304,61 @@ a:hover{color:#F5F5F5}
 
 </div>
 </x-dc>
+<!-- Static copy of the page content for search engines, link previews, reader tools and anyone without JavaScript. Same content as the interactive page; visually hidden. -->
+<div id="vt-static" style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0">
+<header><h1>Vargtimmen</h1><p>Vargtimmen is a creative duo in Stockholm and Norrköping working across online, motion, music and social content, founded in 2026 by Alva Widing and Claudio Diez.</p>
+</header>
+<main>
+<section><h2>Selected film work</h2>
+<article><h3>Lootbox (2024)</h3><p>Client: Klarna, Gymgrossisten. Vargtimmen&#39;s work: Offline, Online, VFX, Grade, Motion.</p><ul><li>Production: Bsmart</li><li>Director: Max Thedeby</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=JZb7riTELYE">Watch Lootbox</a> </p></article>
+<article><h3>Länge Leve Tekniken (2025)</h3><p>Client: Elgiganten. Vargtimmen&#39;s work: Online, VFX.</p><ul><li>Agency: Leo</li><li>Production: NewNew</li><li>Director: Filip Tellander</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=-sKX6KPfHPQ">Watch Länge Leve Tekniken (part 1)</a> <a tabindex="-1" href="https://www.youtube.com/watch?v=nbxuADVK-TE">Watch Länge Leve Tekniken (part 2)</a> <a tabindex="-1" href="https://www.youtube.com/watch?v=uI2jI-xwuQg">Watch Länge Leve Tekniken (part 3)</a> </p></article>
+<article><h3>Dungeons II Release Trailer (2026)</h3><p>Client: Minecraft. Vargtimmen&#39;s work: Offline, Online, Sound.</p><ul><li>Agency: Mojang</li><li>Production: Rabbits Foot</li><li>Art director: Johan Aronsson</li><li>Producer: Sara Sundgren</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=nHW7oH_kZd4">Watch Dungeons II Release Trailer</a> </p></article>
+<article><h3>Kånken 2025 (2025)</h3><p>Client: Fjällräven. Vargtimmen&#39;s work: Offline, Online, Grade.</p><ul><li>Production: Bsmart</li><li>Director: Max Thedeby</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=38ttgG66i4c">Watch Kånken 2025</a> </p></article>
+<article><h3>Home Of Safety (2022)</h3><p>Client: Sektor Alarm. Vargtimmen&#39;s work: Online, Motion.</p><ul><li>Agency: Åkestam Holst</li><li>Production: Bsmart</li><li>DoP: Karl-Fredrik von Hausswolff</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=9eS1Uaz68aY">Watch Home Of Safety</a> </p></article>
+<article><h3>Kundägt Betyder Återbäring (2025)</h3><p>Client: Länsförsäkringar. Vargtimmen&#39;s work: Online.</p><ul><li>Agency: Byn</li><li>Production: Lavette</li><li>Project manager: Maria Kufver</li><li>Production manager: Fanny Johannesson</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=bwyj8eokqR8">Watch Kundägt Betyder Återbäring (part 1)</a> <a tabindex="-1" href="https://www.youtube.com/watch?v=rQyUh5lrqcQ">Watch Kundägt Betyder Återbäring (part 2)</a> <a tabindex="-1" href="https://www.youtube.com/watch?v=MA_BNJal84U">Watch Kundägt Betyder Återbäring (part 3)</a> </p></article>
+<article><h3>Sweet Lovin (2021)</h3><p>Client: 7-Eleven. Vargtimmen&#39;s work: Offline, Online.</p><ul><li>Agency: Åkestam Holst</li><li>Production: Bsmart</li><li>Creative director: Joakim Khoury</li><li>Art director: Andreas Karlsson</li><li>Copywriter: Noah Bramme</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=rS7o92cYLCA">Watch Sweet Lovin (part 1)</a> <a tabindex="-1" href="https://www.youtube.com/watch?v=jKDZftK-kTo">Watch Sweet Lovin (part 2)</a> </p></article>
+<article><h3>Travel Rewards (2024)</h3><p>Client: SAS, Lunar. Vargtimmen&#39;s work: Offline, Online, Grade.</p><ul><li>Production: Bsmart</li><li>Director: Max Thedeby</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=xmtGscw4ByE">Watch Travel Rewards</a> </p></article>
+<article><h3>Solen (2026)</h3><p>Client: Yukimi. Vargtimmen&#39;s work: Online, VFX.</p><ul><li>Director &amp; choreographer: Mona Namér</li><li>Post: Tint Post</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=YnM18sw5BnI">Watch Solen</a> </p></article>
+<article><h3>Babygirl (2026)</h3><p>Client: Linnea Awad. Vargtimmen&#39;s work: Online, VFX.</p><ul><li>Production: B-Reel Films</li><li>Director: Michael Sjösten</li><li>Post: Company 3</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=8AdfOUme13s">Watch Babygirl</a> </p></article>
+<article><h3>Obsession (2024)</h3><p>Client: Juli Capelius. Vargtimmen&#39;s work: Grade.</p><ul><li>Director &amp; producer: Robin Smed</li></ul><p><a tabindex="-1" href="https://www.youtube.com/watch?v=k4GlSZeGT-A">Watch Obsession</a> </p></article>
+<article><h3>Naturentusiast (2026)</h3><p>Client: Friluftsfrämjandet. Directed and made by Alva Widing. Alva's work: Direction, Offline, Online, Motion, Sound.</p><p><a tabindex="-1" href="https://www.youtube.com/watch?v=m_2v0kMd7ws">Watch Naturentusiast</a></p></article>
+</section>
+<section><h2>About</h2>
+<h3>Alva</h3><p>Music Producer / Creative / Social Media. Alva is an artist based in Stockholm, releasing music as Alya Ave. In 2026 she started Vargtimmen together with Claudio.</p>
+<p>She composed the music for the films Aletheia (2026, directed by Ali Nori), Allt mitt är ditt, och ditt är mitt (2026, directed by Mara Hendre) and Där smaken växer (2025, directed by Emelie Gotting).</p>
+<p>Alongside her work in music and at Vargtimmen, she has worked with digital communication and content creation at Friluftsfrämjandet, where she helped build the organisation&#39;s TikTok presence from the ground up. Her work spans creative concepts, social media strategy, filming and on-camera production.</p>
+<p>She graduated in 2026 with a bachelor&#39;s degree in Communication, Society and Media Production from Linköping University.</p>
+<h3>Claudio</h3><p>Online Artist / Art Director / Motion Designer. Claudio is an online artist and art director based in Stockholm. In 2026 he started Vargtimmen together with Alva, a creative duo working across online, motion, music and social content. He has worked there full time since September.</p>
+<p>He works with high-end finishing and VFX. He has six years in the industry: four at a production company, one at an agency and one in-house, so he knows the work from every side.</p>
+<p>He graduated in 2020 with a bachelor&#39;s degree in Communication, Society and Media Production from Linköping University.</p>
+<p>He has worked as online artist on Guldägg-winning work, won Noomaraton in 2021 and was on the jury for Guldsvanen 2026.</p>
+</section>
+<section><h2>Contact</h2><p><a tabindex="-1" href="mailto:hej@vargtimmen.nu">hej@vargtimmen.nu</a></p>
+<p>Claudio: <a tabindex="-1" href="tel:+46736458592">+46 73 645 85 92</a>, <a tabindex="-1" href="https://www.instagram.com/madebydiez/">Instagram</a>, <a tabindex="-1" href="https://www.imdb.com/name/nm10989800/">IMDb</a>, <a tabindex="-1" href="https://www.linkedin.com/in/claudio-diez-733010188/">LinkedIn</a>. Alva: <a tabindex="-1" href="tel:+46707402314">+46 70 740 23 14</a>, <a tabindex="-1" href="https://www.instagram.com/alva.widing/">Instagram</a>, <a tabindex="-1" href="https://open.spotify.com/artist/7o7wkEPuQbsK26NuMRKIqt">Spotify</a>, <a tabindex="-1" href="https://www.linkedin.com/in/alva-widing-b7b3591b1/">LinkedIn</a>.</p></section>
+<section lang="sv"><h2>Om Vargtimmen</h2><p>Vargtimmen är en kreativ duo i Stockholm och Norrköping som gör film, motion, musik och socialt innehåll för varumärken. Alva Widing och Claudio Diez startade Vargtimmen AB 2026.</p><p>Vi arbetar med klippning (offline), online och finish, färgsättning, VFX, motion graphics, ljud och musikproduktion samt innehåll för sociala medier. Bland uppdragsgivarna finns Klarna, Elgiganten, Fjällräven, SAS, Länsförsäkringar, 7-Eleven, Minecraft och Friluftsfrämjandet. Kontakt: hej@vargtimmen.nu.</p></section>
+</main></div>
 <script type="text/x-dc" data-dc-script data-props='{"wolfCursor":{"editor":"boolean","default":true},"spinSpeed":{"editor":"range","default":0.022,"min":0,"max":0.15,"step":0.002,"unit":"rad/s"},"grain":{"editor":"range","default":1,"min":0,"max":1.6,"step":0.05}}'>
 // background stars: 30% of the old size, and the ones nearest the viewer (largest perspective scale) are cut further, down to 12%
+const VT_SLUG = { 1: 'lootbox', 2: 'lange-leve-tekniken', 3: 'dungeons-ii-release-trailer', 4: 'naturentusiast', 5: 'kanken-2025', 6: 'home-of-safety', 7: 'kundagt-betyder-aterbaring', 8: 'sweet-lovin', 9: 'travel-rewards', 10: 'solen', 11: 'babygirl', 12: 'obsession' };
+const VT_NAME = { 1: 'Lootbox, Klarna', 2: 'Länge Leve Tekniken, Elgiganten', 3: 'Dungeons II Release Trailer, Minecraft', 4: 'Naturentusiast, Friluftsfrämjandet', 5: 'Kånken 2025, Fjällräven', 6: 'Home Of Safety, Sektor Alarm', 7: 'Kundägt Betyder Återbäring, Länsförsäkringar', 8: 'Sweet Lovin, 7-Eleven', 9: 'Travel Rewards, SAS', 10: 'Solen, Yukimi', 11: 'Babygirl, Linnea Awad', 12: 'Obsession, Juli Capelius' };
+// share links: #about/alva, #contact, #list, #work/lootbox (no hash = the sky). Only reads and writes the address; the sky itself is never touched.
+const vtParse = (h) => {
+  const p = String(h || '').replace(/^#\/?/, '').split('/');
+  if (p[0] === 'work' && p[1]) { for (const k in VT_SLUG) if (VT_SLUG[k] === p[1]) return { view: 'sky', film: +k, fi: 0 }; }
+  if (p[0] === 'list') return { view: 'list', film: null };
+  if (p[0] === 'about') return (p[1] === 'alva' || p[1] === 'claudio') ? { view: 'about', film: null, who: p[1] } : { view: 'about', film: null };
+  if (p[0] === 'contact') return { view: 'contact', film: null };
+  return { view: 'sky', film: null };
+};
+const vtHash = (st) => st.film !== null && VT_SLUG[st.film] ? '#work/' + VT_SLUG[st.film] : st.view === 'list' ? '#list' : st.view === 'about' ? '#about/' + (st.who === 'alva' ? 'alva' : 'claudio') : st.view === 'contact' ? '#contact' : '';
+const vtTitle = (st) => st.film !== null && VT_NAME[st.film] ? VT_NAME[st.film] + ' | Vargtimmen' : st.view === 'list' ? 'Work | Vargtimmen, creative duo' : st.view === 'about' ? 'About | Vargtimmen, creative duo' : st.view === 'contact' ? 'Contact | Vargtimmen, creative duo' : 'Vargtimmen | Creative duo for film & music';
+const ROT = 3 * Math.PI / 180; // the whole star drawing is turned 3 degrees counterclockwise
 const bgk = (sc) => 0.3 * (1 - 0.6 * Math.min(1, Math.max(0, (sc - 1) / 0.86)));
 class Component extends DCLogic {
   constructor(props) {
     super(props);
     this.state = { mx: -100, my: -100, hot: null, inside: false, view: 'sky', angle: 0, pitch: 0, dragging: false, logoHover: false, w: 1440, h: 900, who: 'claudio', ws: null, film: null, fi: 0 };
+    try { this.state = { ...this.state, ...vtParse(location.hash) }; this._vh = vtHash(this.state); } catch (e) {}
     this.yaw = 0; this.pitchOff = 0; this.vy = 0; this.vp = 0;
     this.f = 1; this.last = 0; this.dir = 1;
     this.drag = false; this.lx = 0; this.ly = 0; this.lt = 0;
@@ -482,8 +548,30 @@ class Component extends DCLogic {
   }
   componentDidMount() {
     this.loadWolves();
+    this.onHash = () => {
+      try {
+        const h = location.hash === '#' ? '' : location.hash; if (h === this._vh) return;
+        const p = vtParse(h), old = this.state.view; this._vh = vtHash({ film: p.film === undefined ? null : p.film, view: p.view, who: p.who || this.state.who });
+        if (p.view === 'sky' && (old === 'about' || old === 'contact')) this.playIntro();
+        this.setState({ view: p.view, film: p.film === undefined ? null : p.film, fi: 0, hot: null, ...(p.who ? { who: p.who } : {}) });
+      } catch (e) {}
+    };
+    try { window.addEventListener('hashchange', this.onHash); } catch (e) {}
+    this.vtSync(true);
     this.onKey = (e) => { if (e.key === 'Escape') this.closeFilm(); };
     try { window.addEventListener('keydown', this.onKey); } catch (e) {}
+    // dragging a title must only rotate the sky: stop the browser's own link/text drag (it would hijack the mouse and leave the drag state stuck)
+    this.onNativeDrag = (e) => { const t = e.target; if (t && t.closest && t.closest('#vt-b-root')) e.preventDefault(); };
+    this.endDrag = () => { if (this.drag) { this.drag = false; if (Math.abs(this.vy) > 0.05) this.dir = this.vy > 0 ? 1 : -1; this.setState({ dragging: false }); } };
+    try {
+      document.addEventListener('dragstart', this.onNativeDrag, true);
+      document.addEventListener('selectstart', this.onNativeDrag, true);
+      window.addEventListener('mouseup', this.endDrag, true);
+      window.addEventListener('touchend', this.endDrag, true);
+      window.addEventListener('touchcancel', this.endDrag, true);
+      window.addEventListener('blur', this.endDrag);
+      document.addEventListener('dragend', this.endDrag, true);
+    } catch (e) {}
     let reduced = false;
     try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
     this.reduced = reduced;
@@ -507,6 +595,7 @@ class Component extends DCLogic {
           const damp = Math.exp(-dt / 0.55);
           this.vy *= damp; this.vp *= damp;
           this.yaw += (this.vy + speed * this.dir * this.f) * dt;
+          if (!this.introOn) { if (this.yaw > 0.4) this.dir = -1; else if (this.yaw < -0.4) this.dir = 1; } // TEST: sway around the landing view instead of full spin
           this.pitchOff += this.vp * dt;
           if (Math.abs(this.vp) < 0.08) {
             const n = Math.round(this.pitchOff / TAU) * TAU;
@@ -524,7 +613,7 @@ class Component extends DCLogic {
         }
         const p = this.pitchOff, ang = this.yaw + intro;
         const idle = !(this.drag || this.introOn || Math.abs(this.vy) > 0.05 || Math.abs(this.vp) > 0.05);
-        const gap = idle ? (this.state.view === 'sky' ? 48 : 100) : 0;
+        const gap = idle ? (this.state.view === 'sky' ? 15 : 100) : 0;
         if ((Math.abs(ang - this.shown.a) > 1e-5 || Math.abs(p - this.shown.p) > 1e-5) && now - (this._pT || 0) >= gap && now - (this._scT || -1e9) > 250) {
           this._pT = now; this.shown = { a: ang, p: p };
           this._ang = ang; this._pit = p;
@@ -547,7 +636,16 @@ class Component extends DCLogic {
   componentWillUnmount() {
     if (this.raf) cancelAnimationFrame(this.raf);
     try { if (this._ro) this._ro.disconnect(); } catch (e) {}
-    try { window.removeEventListener('keydown', this.onKey); } catch (e) {}
+    try { window.removeEventListener('keydown', this.onKey); window.removeEventListener('hashchange', this.onHash); } catch (e) {}
+    try {
+      document.removeEventListener('dragstart', this.onNativeDrag, true);
+      document.removeEventListener('selectstart', this.onNativeDrag, true);
+      window.removeEventListener('mouseup', this.endDrag, true);
+      window.removeEventListener('touchend', this.endDrag, true);
+      window.removeEventListener('touchcancel', this.endDrag, true);
+      window.removeEventListener('blur', this.endDrag);
+      document.removeEventListener('dragend', this.endDrag, true);
+    } catch (e) {}
   }
   _tab(nf, nd) {
     // fixed 3D positions of the filler and dust stars (same random sequence as the template render), built once
@@ -592,13 +690,14 @@ class Component extends DCLogic {
     const E = this._els, T = this._tab(P.nf, P.nd);
     const ang = this._ang || 0, tilt = 0.28 + (this._pit || 0);
     const cT = Math.cos(ang), sT = Math.sin(ang), cP = Math.cos(tilt), sP = Math.sin(tilt);
-    const CX = P.CX, CY = P.CY, SX = P.SX, SY = P.SY, W = P.W, HH = P.HH, fp = T.f, dp = T.d;
+    const CX = P.CX, CY = P.CY, SX = P.SX, SY = P.SY, W = P.W, HH = P.HH, fp = T.f, dp = T.d, RC = Math.cos(ROT), RS = Math.sin(ROT);
     for (let i = 0; i < P.nf; i++) {
       const e = E.f[i]; if (!e) continue;
       const px = fp[i * 3], py = fp[i * 3 + 1], pz = fp[i * 3 + 2];
       const x1 = px * cT + pz * sT, z1 = -px * sT + pz * cT, y2 = py * cP - z1 * sP, z2 = py * sP + z1 * cP;
       const sc = 2.6 / (2.6 - z2), dep = Math.max(0, Math.min(1, (z2 + 1.2) / 2.4));
-      const t = 'translate(' + Math.round((CX + x1 * SX * sc) * 10) / 10 + 'px,' + Math.round((CY + y2 * SY * sc) * 10) / 10 + 'px) scale(' + Math.round(sc * bgk(sc) * 1000) / 1000 + ')';
+      const fdx = x1 * SX * sc, fdy = y2 * SY * sc;
+      const t = 'translate(' + Math.round((CX + fdx * RC + fdy * RS) * 10) / 10 + 'px,' + Math.round((CY - fdx * RS + fdy * RC) * 10) / 10 + 'px) scale(' + Math.round(sc * bgk(sc) * 1000) / 1000 + ')';
       if (e._t !== t) { e._t = t; e.style.transform = t; }
       const o = String(Math.round((0.4 + 0.5 * dep) * 100) / 100);
       if (e._o !== o) { e._o = o; e.style.opacity = o; }
@@ -620,7 +719,7 @@ class Component extends DCLogic {
       const n = m.nodes[i];
       const e = E.sn[i];
       if (e) {
-        const t = 'translate(' + Math.round(n.x) + 'px,' + Math.round(n.y) + 'px)';
+        const t = 'translate(' + Math.round(n.x * 20) / 20 + 'px,' + Math.round(n.y * 20) / 20 + 'px)';
         if (e._t !== t) { e._t = t; e.style.transform = t; }
         if (e._z === undefined || Math.abs(n.z - e._z) >= 6) { e._z = n.z; e.style.zIndex = n.z; }
       }
@@ -633,10 +732,12 @@ class Component extends DCLogic {
       }
       const l = E.sl[i];
       if (l) {
-        const lf = Math.round(n.offs) + 'px';
+        if (l._f !== n.ltx) { l._f = n.ltx; l.style.transform = n.ltx; l.style.padding = n.lpad; l.style.margin = n.lmar; l.style.alignItems = n.lai; l.style.textAlign = n.lta; }
+        const lf = n.lx + 'px';
         if (l._l !== lf) { l._l = lf; l.style.left = lf; }
         const o = String(n.labelO);
         if (l._o !== o) { l._o = o; l.style.opacity = o; }
+        if (l._p !== n.lpe) { l._p = n.lpe; l.style.pointerEvents = n.lpe; }
       }
     }
     for (let i = 0; i < m.lines.length; i++) {
@@ -677,7 +778,27 @@ class Component extends DCLogic {
   prevStop() {
     try { document.querySelectorAll('#vt-prev video').forEach(v => { if (!v.paused) v.pause(); }); } catch (e) {}
   }
-  closeFilm() { if (this.state.film !== null) this.setState({ film: null }); }
+  closeFilm() {
+    if (this.state.film === null) return;
+    if (this._vpushed) { this._vpushed = false; try { history.back(); } catch (e) {} setTimeout(() => { if (this.state.film !== null) this.setState({ film: null }); }, 400); }
+    else this.setState({ film: null });
+  }
+  componentDidUpdate() { this.vtSync(false); }
+  vtSync(first) {
+    try {
+      const st = this.state, want = vtHash(st);
+      document.title = vtTitle(st);
+      window.__vtView = st.view;
+      if (st.view === 'contact') { try { window.dispatchEvent(new Event('vt-view')); } catch (e) {} }
+      if (first) { const cur = location.hash === '#' ? '' : location.hash; this._vh = cur; this._vfilm = st.film !== null; if (want !== cur) { history.replaceState(null, '', location.pathname + location.search + want); this._vh = want; } return; }
+      if (want !== this._vh) {
+        const url = location.pathname + location.search + want;
+        history.pushState(null, '', url); if (st.film !== null && !this._vfilm) this._vpushed = true;
+        this._vh = want;
+      }
+      this._vfilm = st.film !== null;
+    } catch (e) {}
+  }
   startDrag(target, x, y) {
     this.dist = 0;
     if (this.state.view === 'about' || this.state.view === 'contact' || this.state.film !== null) return;
@@ -705,15 +826,34 @@ class Component extends DCLogic {
       { id: 8, title: 'Sweet Lovin', client: '7-Eleven', agency: '', p: [0.85, 0.1, -0.5], year: '2021', yt: ['rS7o92cYLCA', 'jKDZftK-kTo'], prev: 'assets/7-eleven.mp4', cr: [['Agency', 'Åkestam Holst'], ['Production', 'Bsmart'], ['Creative director', 'Joakim Khoury'], ['Art director', 'Andreas Karlsson'], ['Copywriter', 'Noah Bramme']], mine: 'Offline, Online' },
       { id: 9, title: 'Travel Rewards', client: 'SAS, Lunar', agency: '', p: [-0.9, 0.35, 0.0], year: '2024', yt: ['xmtGscw4ByE'], prev: 'assets/sas.mp4', cr: [['Production', 'Bsmart'], ['Director', 'Max Thedeby']], mine: 'Offline, Online, Grade' },
       { id: 10, title: 'Solen', client: 'Yukimi', agency: '', p: [0.3, -0.7, 0.4], year: '2026', yt: ['YnM18sw5BnI'], prev: 'assets/yukimi.mp4', cr: [['Director & choreographer', 'Mona Namér'], ['Post', 'Tint Post']], mine: 'Online, VFX' },
-      { id: 11, title: 'Babygirl', client: 'Linnea Awad', agency: '', p: [-0.1, 0.0, -0.85], year: '2026', yt: ['8AdfOUme13s'], prev: 'assets/babygirl.mp4', cr: [['Production', 'B-Reel Films'], ['Director', 'Michael Sjösten'], ['Post', 'Company 3']], mine: 'Online, VFX', sfx: 'SFX' },
+      { id: 11, title: 'Babygirl', client: 'Linnea Awad', agency: '', p: [-0.1, 0.0, -0.85], year: '2026', yt: ['8AdfOUme13s'], prev: 'assets/babygirl.mp4', cr: [['Production', 'B-Reel Films'], ['Director', 'Michael Sjösten'], ['Post', 'Company 3']], mine: 'Online, VFX' },
       { id: 12, title: 'Obsession', client: 'Juli Capelius', agency: '', p: [0.78, -0.42, 0.1], year: '2024', yt: ['k4GlSZeGT-A'], prev: 'assets/juli-capelius.mp4', cr: [['Director & producer', 'Robin Smed']], mine: 'Grade' }
+,
+      { id: 4, title: 'Naturentusiast', client: 'Friluftsfrämjandet', agency: '', p: [0, 0, 0], year: '2026', yt: ['m_2v0kMd7ws'], prev: 'assets/naturentusiast.mp4', cr: [], who: 'Alva Widing', mine: 'Direction, Offline, Online, Motion, Sound' }
     ];
     data.forEach(d => { d.video = d.yt.length > 0; });
     data.forEach(d => { d.at = d.agency ? ', ' + d.agency : ''; });
-    const pairs = [[1, 2], [2, 3], [1, 5], [5, 6], [6, 7], [7, 8], [3, 7], [1, 9], [9, 5], [10, 3], [10, 2], [11, 6], [12, 10], [12, 8]];
+    let pairs = [[1, 2], [2, 3], [1, 5], [5, 6], [6, 7], [7, 8], [3, 7], [1, 9], [9, 5], [10, 3], [10, 2], [11, 6], [12, 10], [12, 8]];
 
     const W = s.w || 1440, HH = s.h || 900;
     const narrow = W < 700;
+    {
+      // TEST: the real constellation Lupus (the Wolf), 12 stars. In 3D (each star has its own depth), but at the landing view
+      // (yaw 0, default tilt) the 3D positions project back exactly onto the 2D reference, stretched horizontally.
+      const ST = { I: [802, 805, 0.45], L: [570, 989, -0.3], D: [402, 516, -0.1], F: [515, 492, -0.35], H: [694, 607, 0.1], A: [250, 195, -0.45], B: [120, 344, -0.2], C: [187, 409, 0.15], E: [383, 577, 0.35], J: [931, 738, 0.2], K: [817, 898, -0.3], G: [514, 301, -0.5] };
+      const KEYS = ['I', 'L', 'D', 'F', 'H', 'A', 'B', 'C', 'E', 'J', 'K', 'G'];
+      const IDS = [3, 2, 1, 5, 6, 7, 8, 9, 10, 11, 12, 4];
+      const fx = narrow ? 1.0 : 0.8, fy = narrow ? 0.55 : 1.05;
+      const tl = 0.28, cP0 = Math.cos(tl), sP0 = Math.sin(tl);
+      data.forEach(d => {
+        const q = ST[KEYS[IDS.indexOf(d.id)]];
+        const sa = (q[0] - 525.5) / 405.5 * fx, sb = (q[1] - 592) / 397 * fy, z2 = q[2], sc = 2.6 / (2.6 - z2);
+        const x1 = sa / sc, y2 = sb / sc;
+        d.p = [x1, y2 * cP0 + z2 * sP0, -y2 * sP0 + z2 * cP0];
+      });
+      const L = [['A', 'B'], ['A', 'C'], ['B', 'C'], ['C', 'D'], ['D', 'E'], ['D', 'F'], ['F', 'G'], ['F', 'H'], ['H', 'I'], ['I', 'J'], ['I', 'L'], ['K', 'L'], ['E', 'L']];
+      pairs = L.map(l => [IDS[KEYS.indexOf(l[0])], IDS[KEYS.indexOf(l[1])]]);
+    }
     const TOPN = 88;
     const stageH = Math.max(400, HH - 200);
     const sky = s.view === 'sky';
@@ -721,28 +861,30 @@ class Component extends DCLogic {
     if (page) this.lastPage = s.view;
     const pg = this.lastPage || 'about';
     // label width from the actual text, so the cloud is sized to never need a label on the other side
-    const lw = Math.max.apply(null, data.map(d => Math.max(d.title.length * 7.8, (d.client + d.at).length * 6.6)));
+    const lw = Math.max.apply(null, data.map(d => Math.max((d.id === 3 ? 15 : d.id === 7 ? 15 : d.title.length) * 7.8, (d.client + d.at).length * 6.6)));
     const labelW = narrow ? 150 : Math.ceil(lw + 34), edge = narrow ? 14 : 24;
     const xl = narrow ? edge + 6 : edge, xr = narrow ? W - edge - 36 : W - edge - labelW;
     const CX = narrow ? W / 2 - 8 : W / 2 - 20;
     // portrait: the cloud is 5% taller upward and 10% downward (the window is [yTop, yBot] inside the stage)
     const yTop = narrow ? 22 - 0.05 * stageH : 0, yBot = narrow ? stageH - 22 + 0.10 * stageH : 0;
-    const CY = narrow ? (yTop + yBot) / 2 : stageH / 2;
+    const CY = narrow ? (yTop + yBot) / 2 - 5 : stageH / 2 + 42;
     // desktop: the cloud grows with the width of the page; labels are kept on screen per node (below), not by shrinking the whole system
     const SX = narrow ? Math.min((xr - CX) / 1.07, (CX - xl) / 1.07) : Math.min(0.42 * W, 1100, (CX - xl) / 1.07);
     const ymul = narrow ? 1.5 * 1.15 : 1;
-    const SY = (narrow ? stageH * 0.4 : stageH * 0.386) * ymul;
+    const SY = (narrow ? stageH * 0.4 : stageH * 0.386 * 0.95 * 0.93) * ymul;
     const calcSky = (ang, pit, only) => {
     const th = ang, tilt = 0.28 + pit;
     const cT = Math.cos(th), sT = Math.sin(th), cP = Math.cos(tilt), sP = Math.sin(tilt);
-    const project = (p) => {
+    const RC = Math.cos(ROT), RS = Math.sin(ROT);
+    const project = (p, norot) => {
       const x1 = p[0] * cT + p[2] * sT;
       const z1 = -p[0] * sT + p[2] * cT;
       const y2 = p[1] * cP - z1 * sP;
       const z2 = p[1] * sP + z1 * cP;
       const sc = 2.6 / (2.6 - z2);
       const depth = Math.max(0, Math.min(1, (z2 + 1.2) / 2.4));
-      return { x: CX + x1 * SX * sc, y: CY + y2 * SY * sc, sc, depth, z: Math.round(z2 * 100) + 200 };
+      const dx = x1 * SX * sc, dy = y2 * SY * sc;
+      return norot ? { x: CX + dx, y: CY + dy, sc, depth, z: Math.round(z2 * 100) + 200 } : { x: CX + dx * RC + dy * RS, y: CY - dx * RS + dy * RC, sc, depth, z: Math.round(z2 * 100) + 200 };
     };
     // one glow recipe for every star on the page
     const glow = (size, a) => {
@@ -757,7 +899,7 @@ class Component extends DCLogic {
       const q = project(d.p);
       // soft limit on the right: a node eases against the edge so its own label always fits, and never switches side
       const off = 22 + (4.6 * q.sc) / 2 + 7;
-      const own = Math.max(d.title.length * 7.8, (d.client + d.at).length * 6.6);
+      const own = Math.max((d.id === 3 ? 15 : d.id === 7 ? 15 : d.title.length) * 7.8, (d.client + d.at).length * 6.6);
       const lim = W - edge - off - (narrow ? Math.min(own, labelW - 34) : own), k = 80;
       if (q.x > lim - k) q.x = lim - k + k * Math.tanh((q.x - (lim - k)) / k);
       if (narrow) {
@@ -774,14 +916,15 @@ class Component extends DCLogic {
       const size = 4.6 * q.sc * (hot ? 1.35 : 1);
       return {
         ...d, i: i,
-        x: +q.x.toFixed(1), y: +q.y.toFixed(1), z: hot ? 400 : q.z, lpe: hot ? 'auto' : 'none',
+        x: +q.x.toFixed(2), y: +q.y.toFixed(2), z: hot ? 400 : q.z, lpe: 'none',
         s: 4.6, h: 2.3, k: +(q.sc * (hot ? 1.35 : 1)).toFixed(3),
         o: +(0.55 + 0.45 * q.depth).toFixed(2),
         shadow: GL[hot ? 'nh' : 'n'],
         offs: +(22 + size / 2 + 7).toFixed(1),
         pe: sky ? 'auto' : 'none', ti: sky ? 0 : -1,
         ws: narrow ? 'normal' : 'nowrap', lmax: narrow ? (labelW - 34) + 'px' : 'none',
-        labelO: sky ? (s.hot === null || hot ? +(0.35 + 0.65 * q.depth).toFixed(2) : 0.2) : 0,
+        tl: d.id === 3 ? 'Dungeons II\nRelease Trailer' : d.id === 7 ? 'Kundägt Betyder\nÅterbäring' : d.title,
+        labelO: sky ? (s.hot === null || hot ? +((narrow ? 0.55 : 0.35) + (narrow ? 0.45 : 0.65) * q.depth).toFixed(2) : 0.2) : 0,
         anim: d.video ? 'twsoft' : 'tw',
         dur: +(3 + (i % 4) * 0.8).toFixed(1),
         delay: +(i * 0.5).toFixed(2),
@@ -791,15 +934,30 @@ class Component extends DCLogic {
       };
     });
     {
+      const FL = this._flip || (this._flip = {});
+      const bw = (n) => narrow ? Math.min(Math.max(Math.max.apply(null, String(n.tl).split('\n').map(x => x.length)) * 7.8, (n.client + n.at).length * 6.6), labelW - 34) : Math.max(Math.max.apply(null, String(n.tl).split('\n').map(x => x.length)) * 7.8, (n.client + n.at).length * 6.6);
+      const bh = (n) => narrow ? 16 + 20 * String(n.tl).split('\n').length + 16 * Math.max(1, Math.ceil((n.client + n.at).length * 6.6 / (labelW - 34))) : 40 + (String(n.tl).indexOf('\n') >= 0 ? 20 : 0);
+      const place = (r, f) => { r.l = f ? r.n.x - (r.n.offs - 22) - r.w : r.n.x - 22 + r.n.offs; };
       const R = nodes.map(n => {
-        const own = Math.max(n.title.length * 7.8, (n.client + n.at).length * 6.6);
-        return { n: n, l: n.x + n.offs, t: n.y - (narrow ? 30 : 20), w: narrow ? Math.min(own, labelW - 34) : own, h: narrow ? 56 : 40, d: sky && s.hot === n.id ? 9 : pr[n.id].depth };
+        const w = bw(n), h = bh(n);
+        const r = { n: n, l: 0, t: n.y - h / 2, w: w, h: h, d: sky && s.hot === n.id ? 9 : pr[n.id].depth + (narrow ? (({7: 0.47, 8: 0.38, 11: 0.3, 4: 0.3, 3: 0.2, 1: 0.15, 2: 0, 12: 0.3, 6: 0, 9: 0.25, 5: 0.3})[n.id] || 0) : 0) };
+        place(r, false);
+        return r;
       });
+      const hit = (a, b) => a.l < b.l + b.w + 6 && b.l < a.l + a.w + 6 && a.t < b.t + b.h && b.t < a.t + a.h;
       R.forEach((a, i) => R.forEach((b, j) => {
-        if (j <= i) return;
-        if (a.l < b.l + b.w + 6 && b.l < a.l + a.w + 6 && a.t < b.t + b.h && b.t < a.t + a.h) (a.d < b.d ? a : b).n.labelO = 0;
+        if (j <= i || a.n.labelO === 0 || b.n.labelO === 0 || !hit(a, b)) return;
+        const lo = a.d < b.d ? a : b;
+        lo.n.labelO = 0;
       }));
+      nodes.forEach(n => {
+        const f = false;
+        n.flip = f; n.lx = f ? 44 - Math.round(n.offs) : Math.round(n.offs);
+        n.ltx = f ? 'translate(-100%, -50%)' : 'translateY(-50%)'; n.lpad = f ? '8px 14px 8px 10px' : '8px 10px 8px 14px'; n.lmar = f ? '0 -14px 0 0' : '0 0 0 -14px';
+        n.lai = f ? 'flex-end' : 'flex-start'; n.lta = f ? 'right' : 'left';
+      });
     }
+    nodes.forEach(n => { n.lpe = sky && n.labelO > 0 ? 'auto' : 'none'; });
     const lines = pairs.map((p, li) => {
       const a = pr[p[0]], b = pr[p[1]];
       const hot = sky && (s.hot === p[0] || s.hot === p[1]);
@@ -814,7 +972,7 @@ class Component extends DCLogic {
       const u = rnd() * 2 - 1, a = rnd() * Math.PI * 2, r = 0.9 + rnd() * 0.25;
       const k = Math.sqrt(1 - u * u);
       const q = project([r * k * Math.cos(a), r * u * 0.8, r * k * Math.sin(a)]);
-      const base = 1.6 + rnd() * 1.6;
+      const base = (1.6 + rnd() * 1.6) * 1.18;
       return {
         i: fi, x: +q.x.toFixed(1), y: +q.y.toFixed(1), z: q.z,
         s: +base.toFixed(2), h: +(base / 2).toFixed(2), k: +(q.sc * bgk(q.sc)).toFixed(3),
@@ -827,8 +985,8 @@ class Component extends DCLogic {
     const rnd2 = () => { seed2 = (seed2 * 16807) % 2147483647; return seed2 / 2147483647; };
     const dust = only ? [] : Array.from({ length: narrow ? 28 : 70 }, (_, di) => {
       const rad = Math.sqrt(rnd2()) * 1.2, a = rnd2() * Math.PI * 2;
-      const q = project([rad * Math.cos(a) * 1.5, (rnd2() * 2 - 1) * 1.0, rad * Math.sin(a)]);
-      const base = 1 + rnd2() * 1.2;
+      const q = project([rad * Math.cos(a) * 1.5, (rnd2() * 2 - 1) * 1.0, rad * Math.sin(a)], true);
+      const base = (1 + rnd2() * 1.2) * 1.18;
       return {
         i: di, x: +((50 + (q.x - CX) / SX * 36.1) / 100 * W).toFixed(1), y: +((50 + (q.y - CY) / SY * 50) / 100 * HH).toFixed(1),
         s: +base.toFixed(2), h: +(base / 2).toFixed(2), k: +(q.sc * bgk(q.sc)).toFixed(3),
@@ -865,9 +1023,9 @@ class Component extends DCLogic {
     };
     const about = s.view === 'about', who = s.who || 'claudio';
     const aW = narrow ? Math.max(240, W - 40) : Math.round(Math.min(470, Math.max(360, W * 0.34)));
-    const aL = narrow ? Math.round((W - aW) / 2) : Math.round(W * 0.17);
-    const aT = Math.max(110, Math.round((HH - 560) / 2 - HH * 0.03));
-    const phA = aL + aW + 36;
+    let aL = narrow ? Math.round((W - aW) / 2) : Math.round(W * 0.17);
+    let aT = Math.max(110, Math.round((HH - 560) / 2 - HH * 0.03));
+    let phA = aL + aW + 36;
     const nowT = performance.now();
     if (about && !this._wasAbout) this._aboutT = nowT;
     this._wasAbout = about;
@@ -876,6 +1034,8 @@ class Component extends DCLogic {
     const phS = Math.round(Math.max(200, Math.min(560, W * 0.33, W - phA - W * 0.05)));
     // photo: one 4:5 slideshow per person, sized to fit under the tabs
     const phSt = Math.round(Math.max(160, Math.min(phS, (HH - aT - 40) / 1.25)));
+    // TEST: centre the About group (text + photo) optically on the page
+    if (!narrow) { aL = Math.round((W - (aW + 36 + phSt)) / 2); phA = aL + aW + 36; aT = Math.round(0.49 * HH - phSt * 1.25 / 2); }
     const ws = s.ws;
     const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
     const WOLVES = false; // the wolf heads on About are switched off for now; set to true to bring them back
@@ -934,7 +1094,7 @@ class Component extends DCLogic {
     const fh = Math.round(pw * 9 / 16);
     // first film plays at once; any further films of the project sit under it, in order
     const films = fd ? fd.yt.map((y, i) => ({ src: ytsrc(y, i === 0), w: pw, h: fh, load: i === 0 ? 'eager' : 'lazy' })) : [];
-    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: 'Claudio Diez', v: fd.mine }, ...(fd.sfx ? [{ l: 'Alva Widing', v: fd.sfx }] : [])]) : [];
+    const filmCells = fd ? fd.cr.map(r => ({ l: r[0] || '\u00a0', v: r[1] })).concat([{ l: 'Year', v: fd.year }, { l: fd.who || 'Claudio Diez', v: fd.mine }]) : [];
     const previews = narrow ? [] : data.filter(d => d.prev).map(d => ({ i: d.id, src: d.prev, o: s.hot === d.id ? 1 : 0 }));
     const on = this.props.wolfCursor !== false;
     return {
@@ -988,7 +1148,7 @@ class Component extends DCLogic {
       logoIn: () => this.setState({ logoHover: true }),
       logoOut: () => this.setState({ logoHover: false }),
       logoGlow: s.logoHover ? 1 : 0,
-      logoSrc: 'assets/logo-off.svg', logoLitSrc: 'assets/logo-lit.svg',
+      logoSrc: 'assets/logo-off.webp', logoLitSrc: 'assets/logo-lit.webp',
       down: (e) => { this.startDrag(e.target, e.clientX, e.clientY); },
       tdown: (e) => { const t = e.touches && e.touches[0]; if (t) this.startDrag(e.target, t.clientX, t.clientY); },
       tmove: (e) => { const t = e.touches && e.touches[0]; if (t && this.drag) this.dragBy(t.clientX, t.clientY, 1); },
@@ -1027,6 +1187,25 @@ class Component extends DCLogic {
     };
   }
 }
+</script>
+<script>/* TEST ONLY: spinning head above contact. Safari gets HEVC alpha, everyone else VP9 alpha. */
+(function(){var W="assets/head-vp9.webm",H="assets/head-hevc.mp4";
+var ua=navigator.userAgent,safari=/Safari/.test(ua)&&!/Chrome|Chromium|Edg|OPR|Android/.test(ua);
+// the head film is fetched only when Contact is opened (or about to be: pointer over the Contact link)
+function wake(){var v=document.querySelectorAll("video.vt-head");for(var i=0;i<v.length;i++){var e=v[i];if(!e.getAttribute("data-set")){e.setAttribute("data-set","1");e.muted=true;e.preload="auto";e.src=safari?H:W;var p=e.play();if(p&&p.catch)p.catch(function(){});}}}
+function fix(){if(window.__vtView==="contact")wake();}
+window.addEventListener("vt-view",fix);setInterval(fix,400);
+document.addEventListener("pointerover",function(e){var t=e.target&&e.target.closest&&e.target.closest('a[href="#contact"]');if(t)wake();},true);
+document.addEventListener("touchstart",function(e){var t=e.target&&e.target.closest&&e.target.closest('a[href="#contact"]');if(t)wake();},{capture:true,passive:true});
+// hover clips: wait until the page is quiet, then fetch them one by one (desktop only; phones fetch a clip only when it is played)
+try{if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){window.addEventListener("load",function(){setTimeout(function(){var q=[].slice.call(document.querySelectorAll("#vt-prev video"));(function next(){var v=q.shift();if(!v)return;if(v.readyState===0&&v.paused){v.preload="auto";v.load();}setTimeout(next,700);})();},3500);});}}catch(x){}
+})();
+// Cookieless visitor statistics. Fill in ONE of these to switch it on (leave empty = off, nothing is loaded):
+// CF = Cloudflare Web Analytics token, UM = Umami website id (UH = its host, e.g. https://cloud.umami.is)
+(function(){var CF="",UM="",UH="https://cloud.umami.is";
+if(CF){var a=document.createElement("script");a.defer=true;a.src="https://static.cloudflareinsights.com/beacon.min.js";a.setAttribute("data-cf-beacon",JSON.stringify({token:CF}));document.head.appendChild(a);}
+if(UM){var b=document.createElement("script");b.defer=true;b.src=UH+"/script.js";b.setAttribute("data-website-id",UM);document.head.appendChild(b);}
+})();
 </script>
 </body>
 </html>
